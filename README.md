@@ -27,3 +27,4 @@ The approved plan includes these joint activities. They are **pending**, not com
 The [Playwright assignment](https://canvas.laurea.fi/courses/14637/assignments/292719) and [Robot assignment](https://canvas.laurea.fi/courses/14637/assignments/292718) both show **30 November 2026 at 21:59** as the due time (Canvas display, checked 30 November). Pushing to GitHub does not submit the Canvas assignments.
 
 Each member should understand and review the code they submit. The Playwright implementation was prepared and executed with AI assistance at Michal's request; Suman's peer review is still pending.
+
