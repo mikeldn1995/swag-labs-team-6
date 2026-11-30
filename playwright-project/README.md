@@ -91,11 +91,11 @@ A failed test needs investigation before calling it an application defect. If th
 
 For an application bug, record: defect ID, linked case, environment, preconditions/data, reproduction steps, expected and actual behaviour, screenshot or trace, severity (impact), priority (urgency) and current status. A Markdown defect record in this repository is sufficient for this project; the assignment does not mandate Bugzilla.
 
-## Limits and review
+## Limits
 
 This suite covers selected login/product cases and one purchase journey using the standard and locked demo accounts in desktop Chromium. The separate Robot suite checks the nine planned cart/checkout cases. Neither suite establishes results for other browsers, mobile devices, performance, security, accessibility compliance or real payments.
 
-The shared journey and [framework comparison](../PROJECT-REPORT.md#comparison-of-the-tools) are complete. Michal submitted the Playwright project URL in Canvas on 30 November 2026. Suman's cross-review and final joint approval remain **pending**; see the [team checklist](../README.md#review-and-submission-status).
+See the [project report](../PROJECT-REPORT.md) for the combined results and framework comparison.
 
 ## Sources
 

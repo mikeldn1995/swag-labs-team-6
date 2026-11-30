@@ -15,7 +15,7 @@
 - Commands: `npm run typecheck`, then `PLAYWRIGHT_BROWSERS_PATH=0 npm test`.
 - The browser was installed inside `node_modules` using `PLAYWRIGHT_BROWSERS_PATH=0 npx playwright install chromium`. For a normal installation, follow the README's default browser-cache commands instead.
 
-This is the original 12-execution record. At the time of this run, Suman's cross-review and the joint framework comparison were pending. See the [later reviewed run](../2026-11-30-reviewed/REPORT.md) and [current team checklist](../../../README.md#review-and-submission-status) for the updated results and status.
+This is the original 12-execution record. At the time of this run, Suman's cross-review and the joint framework comparison were pending. See the [later reviewed run](../2026-11-30-reviewed/REPORT.md) and [current project report](../../../PROJECT-REPORT.md) for the updated results and status.
 
 ## Actual results
 

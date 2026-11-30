@@ -2,7 +2,7 @@
 
 **Team 6:** Suman Balampaki Magar and Michal Kowalczyk.
 
-Suman implemented the original cart and checkout suite. Michal reviewed it, completed the missing checks against the approved plan, and added the shared comparison journey. Suman's review of the Playwright work is still pending; this README does not record joint approval.
+This project tests the cart and checkout cases from the approved Swag Labs test plan, plus the shared purchase journey used to compare the two frameworks.
 
 The tests run against the public [Swag Labs demo](https://www.saucedemo.com/). See the [joint project report](../PROJECT-REPORT.md) for the combined results, review record and framework comparison.
 
