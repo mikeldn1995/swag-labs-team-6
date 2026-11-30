@@ -15,7 +15,7 @@
 - Commands: `npm run typecheck`, then `PLAYWRIGHT_BROWSERS_PATH=0 npm test`.
 - The browser was installed inside `node_modules` using `PLAYWRIGHT_BROWSERS_PATH=0 npx playwright install chromium`. For a normal installation, follow the README's default browser-cache commands instead.
 
-This is the original 12-execution record. At the time of this run, Suman's cross-review and the joint framework comparison were pending. See the [later reviewed run](../2026-11-30-reviewed/REPORT.md) and [current team checklist](../../../README.md#before-final-submission) for the updated results and status.
+This is the original 12-execution record. At the time of this run, Suman's cross-review and the joint framework comparison were pending. See the [later reviewed run](../2026-11-30-reviewed/REPORT.md) and [current team checklist](../../../README.md#review-and-submission-status) for the updated results and status.
 
 ## Actual results
 
@@ -53,7 +53,7 @@ Those initial failures were test synchronization defects, not confirmed Swag Lab
 
 The selected login and product features met their planned assertions in this environment. Results do not cover other accounts, browsers, mobile devices, performance, security, accessibility compliance or real payments. Cart checks here support product/menu scenarios; they do not replace Suman's nine checkout/cart cases. Acceptance of the whole purchase process remains pending the Robot results and joint review.
 
-## Still to do together
+## Remaining work at the time of this run
 
 - Suman runs and reviews this Playwright suite; Michal runs and reviews the Robot suite.
 - Record any agreed changes to data or expectations and combine statuses for all 18 cases.

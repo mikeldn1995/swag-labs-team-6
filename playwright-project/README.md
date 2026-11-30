@@ -95,7 +95,7 @@ For an application bug, record: defect ID, linked case, environment, preconditio
 
 This suite covers selected login/product cases and one purchase journey using the standard and locked demo accounts in desktop Chromium. The separate Robot suite checks the nine planned cart/checkout cases. Neither suite establishes results for other browsers, mobile devices, performance, security, accessibility compliance or real payments.
 
-The shared journey and [framework comparison](../PROJECT-REPORT.md#comparison-of-the-tools) are complete. Suman's cross-review and final joint approval remain **pending**; see the [team checklist](../README.md#before-final-submission).
+The shared journey and [framework comparison](../PROJECT-REPORT.md#comparison-of-the-tools) are complete. Michal submitted the Playwright project URL in Canvas on 30 November 2026. Suman's cross-review and final joint approval remain **pending**; see the [team checklist](../README.md#review-and-submission-status).
 
 ## Sources
 

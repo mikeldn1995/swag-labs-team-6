@@ -97,7 +97,11 @@ Evidence:
 
 No application defects were observed within the final automated runs. The later exploration raised OBS-01 and OBS-02 for requirements review. The missing assertions found during code review were test coverage gaps. All automated executions completed and passed their implemented assertions; final acceptance remains pending rather than inferred from the green results.
 
-Automated coverage is limited to the selected demo accounts, planned functions and recorded desktop Chromium environments. It excludes other browsers, mobile devices, performance, security testing, a full accessibility assessment and real payments. The later exploratory session used the separate environment described in its record. The live demo can change after the run. Final joint review and Canvas submissions are not recorded as complete.
+Automated coverage is limited to the selected demo accounts, planned functions and recorded desktop Chromium environments. It excludes other browsers, mobile devices, performance, security testing, a full accessibility assessment and real payments. The later exploratory session used the separate environment described in its record. The live demo can change after the run. Final joint review remains pending.
+
+## Submission status
+
+Michal submitted the [Playwright project URL](https://github.com/mikeldn1995/swag-labs-team-6/tree/main/playwright-project) to its Canvas assignment on 30 November 2026 at 13:43 (Canvas display). Canvas confirmed a successful submission and attempt 1. It counts for the whole group. The Robot assignment is separate and still showed zero attempts when checked afterwards; Suman will submit it when ready. Submission does not record Suman's review or final joint approval.
 
 ## Sources
 

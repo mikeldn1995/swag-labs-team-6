@@ -23,7 +23,7 @@ The final automated runs on **30 November 2026** passed the implemented checks f
 
 Suman created the original Robot suite. Michal created the Playwright suite, completed the Robot review updates, implemented CMP-01 in both tools and recorded the combined results. Suman's review of the updated work remains pending.
 
-## Before final submission
+## Review and submission status
 
 - [x] Suman implements and runs the Robot Framework cart/checkout tests and commits his original work using his own GitHub account.
 - [x] Michal reviews and reruns the Robot suite, resolves the identified coverage gaps, and records the changes.
@@ -33,4 +33,5 @@ Suman created the original Robot suite. Michal created the Playwright suite, com
 - [x] Perform and record a later manual walkthrough and exploratory checks, including the timing difference from the plan.
 - [ ] Suman reviews and runs the Playwright suite and reviews the updated Robot tests and comparison.
 - [ ] Both members complete the final review, including the provisional checkout tax assumption, exploratory observations, walkthrough timing and recorded changes.
-- [ ] Submit the Playwright repository URL or file in Canvas and upload the Robot project file separately.
+- [x] Michal submitted the Playwright project URL in Canvas on 30 November 2026. Canvas confirmed attempt 1; this submission counts for the group.
+- [ ] Suman submits the Robot project file separately in Canvas when ready.
