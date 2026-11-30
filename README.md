@@ -9,13 +9,13 @@ Fundamentals of Functional Testing, Laurea, autumn 2026.
 
 The projects automate selected cases from our approved **Swag Labs Test Plan — Team 6**. The application under test is the public [Swag Labs demo](https://www.saucedemo.com/).
 
-See the [Playwright README](playwright-project/README.md) for installation, execution, coverage and results. Robot Framework setup and results should be documented in `robot-project/` when that implementation is ready.
+See the [Playwright README](playwright-project/README.md) and [Robot Framework README](robot-project/README.md) for installation, execution, coverage and results.
 
 ## Before final submission
 
 The approved plan includes these joint activities. They are **pending**, not completed by the Playwright run:
 
-- [ ] Suman completes and runs the nine cart/checkout cases and commits his work using his own account.
+- [ ] Suman implemented and ran the Robot Framework cart/checkout tests and committed his work using his own GitHub account.
 - [ ] Suman reviews Michal's Playwright tests, data, assertions and results, and runs the suite from the README.
 - [ ] Michal reviews Suman's Robot tests, data, assertions and results, and runs that suite from its README.
 - [ ] Agree any changes to expectations, including the provisional checkout tax baseline, and record the reason for changes.
