@@ -1,0 +1,10 @@
+{
+  "requirements.txt": "9fd11879d4e5986846d4583b07ac6db287318101d8006dec56b80f043c781749",
+  "resources/common_keywords.robot": "81d499033509d768a0bb0d9c0f10d58131082a57905fdf7c40f73470d2e04013",
+  "tests/cart.robot": "1c67981ce6a86d9ccdf3ae31e5136e59912d86aa9f825f8e901203dff2210f6f",
+  "tests/checkout.robot": "4195d2f1742c3d31dcccecef7218cd2fe57536921ac0b8dd11d27612555eb91a",
+  "tests/checkout_cancellation.robot": "2d75bd724fac9d220ca098e1282d2fb6131468725fe3f7715905db555db42215",
+  "tests/checkout_required_fields.robot": "e2cf725238d5dd75f6f75045f2e35c03783a6ef6e9f0f274024e0e0c618a9ae7",
+  "tests/checkout_totals.robot": "d8b59395aae8cd7e02677750b1d3a02a6eccb92faacb1cfe619ee7d44651fac3",
+  "variables/test_data.robot": "111891ff657332aad4a6db39446a7980bc91c9e5082ed4da4f15c0dfe13b80ca"
+}

@@ -1,0 +1,821 @@
+{
+  "config": {
+    "argv": [
+      "/Users/mikek/.nvm/versions/node/v22.2.0/bin/node",
+      "./node_modules/.bin/playwright",
+      "test"
+    ],
+    "configFile": "./playwright.config.ts",
+    "rootDir": "./tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": true,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 600000,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "./test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "./tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 45000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "./test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "chromium",
+        "testDir": "./tests",
+        "snapshotDir": "./tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 45000,
+        "use": {
+          "baseURL": "https://www.saucedemo.com",
+          "testIdAttribute": "data-test",
+          "screenshot": "on",
+          "trace": "retain-on-failure",
+          "actionTimeout": 10000,
+          "navigationTimeout": 30000,
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36",
+          "viewport": {
+            "width": 1440,
+            "height": 900
+          },
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "chromium"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        {
+          "open": "never",
+          "outputFolder": "playwright-report"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "results/results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "login.spec.ts",
+      "file": "login.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-LP01 | valid standard login opens Products",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1021,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T13:13:49.214Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "environment",
+                      "contentType": "application/json",
+                      "body": "ewogICJyZWNvcmRlZEF0IjogIjIwMjYtMTEtMzBUMTM6MTM6NDkuNDUwWiIsCiAgIm9zIjogIkRhcndpbiAyNy4wLjAgYXJtNjQiLAogICJub2RlIjogInYyMi4yLjAiLAogICJicm93c2VyIjogImNocm9taXVtIiwKICAiYnJvd3NlclZlcnNpb24iOiAiMTU5LjAuODE1NC42IiwKICAicGxheXdyaWdodCI6ICIxLjY1LjEiLAogICJ2aWV3cG9ydCI6IHsKICAgICJ3aWR0aCI6IDE0NDAsCiAgICAiaGVpZ2h0IjogOTAwCiAgfSwKICAiYmFzZVVSTCI6ICJodHRwczovL3d3dy5zYXVjZWRlbW8uY29tIgp9"
+                    },
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "screenshots/01-TC-LP01-screenshot.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "41d3fd2474a19feb00a1-03826f38b47f9bd47305",
+          "file": "login.spec.ts",
+          "line": 6,
+          "column": 1
+        },
+        {
+          "title": "TC-LP02 | rejects wrong password",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1283,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T13:13:50.474Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "environment",
+                      "contentType": "application/json",
+                      "body": "ewogICJyZWNvcmRlZEF0IjogIjIwMjYtMTEtMzBUMTM6MTM6NTAuNDc3WiIsCiAgIm9zIjogIkRhcndpbiAyNy4wLjAgYXJtNjQiLAogICJub2RlIjogInYyMi4yLjAiLAogICJicm93c2VyIjogImNocm9taXVtIiwKICAiYnJvd3NlclZlcnNpb24iOiAiMTU5LjAuODE1NC42IiwKICAicGxheXdyaWdodCI6ICIxLjY1LjEiLAogICJ2aWV3cG9ydCI6IHsKICAgICJ3aWR0aCI6IDE0NDAsCiAgICAiaGVpZ2h0IjogOTAwCiAgfSwKICAiYmFzZVVSTCI6ICJodHRwczovL3d3dy5zYXVjZWRlbW8uY29tIgp9"
+                    },
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "screenshots/02-TC-LP02-screenshot.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "41d3fd2474a19feb00a1-eae69ec4397b89380031",
+          "file": "login.spec.ts",
+          "line": 14,
+          "column": 3
+        },
+        {
+          "title": "TC-LP02 | rejects unknown username",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 533,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T13:13:51.762Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "environment",
+                      "contentType": "application/json",
+                      "body": "ewogICJyZWNvcmRlZEF0IjogIjIwMjYtMTEtMzBUMTM6MTM6NTEuNzY1WiIsCiAgIm9zIjogIkRhcndpbiAyNy4wLjAgYXJtNjQiLAogICJub2RlIjogInYyMi4yLjAiLAogICJicm93c2VyIjogImNocm9taXVtIiwKICAiYnJvd3NlclZlcnNpb24iOiAiMTU5LjAuODE1NC42IiwKICAicGxheXdyaWdodCI6ICIxLjY1LjEiLAogICJ2aWV3cG9ydCI6IHsKICAgICJ3aWR0aCI6IDE0NDAsCiAgICAiaGVpZ2h0IjogOTAwCiAgfSwKICAiYmFzZVVSTCI6ICJodHRwczovL3d3dy5zYXVjZWRlbW8uY29tIgp9"
+                    },
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "screenshots/03-TC-LP02-screenshot.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "41d3fd2474a19feb00a1-d45e2df8b20abbe6b975",
+          "file": "login.spec.ts",
+          "line": 14,
+          "column": 3
+        },
+        {
+          "title": "TC-LP03 | validates both fields empty",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 438,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T13:13:52.300Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "environment",
+                      "contentType": "application/json",
+                      "body": "ewogICJyZWNvcmRlZEF0IjogIjIwMjYtMTEtMzBUMTM6MTM6NTIuMzA0WiIsCiAgIm9zIjogIkRhcndpbiAyNy4wLjAgYXJtNjQiLAogICJub2RlIjogInYyMi4yLjAiLAogICJicm93c2VyIjogImNocm9taXVtIiwKICAiYnJvd3NlclZlcnNpb24iOiAiMTU5LjAuODE1NC42IiwKICAicGxheXdyaWdodCI6ICIxLjY1LjEiLAogICJ2aWV3cG9ydCI6IHsKICAgICJ3aWR0aCI6IDE0NDAsCiAgICAiaGVpZ2h0IjogOTAwCiAgfSwKICAiYmFzZVVSTCI6ICJodHRwczovL3d3dy5zYXVjZWRlbW8uY29tIgp9"
+                    },
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "screenshots/04-TC-LP03-screenshot.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "41d3fd2474a19feb00a1-22be6af19ccde6515903",
+          "file": "login.spec.ts",
+          "line": 21,
+          "column": 3
+        },
+        {
+          "title": "TC-LP03 | validates username empty",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 438,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T13:13:52.745Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "environment",
+                      "contentType": "application/json",
+                      "body": "ewogICJyZWNvcmRlZEF0IjogIjIwMjYtMTEtMzBUMTM6MTM6NTIuNzQ4WiIsCiAgIm9zIjogIkRhcndpbiAyNy4wLjAgYXJtNjQiLAogICJub2RlIjogInYyMi4yLjAiLAogICJicm93c2VyIjogImNocm9taXVtIiwKICAiYnJvd3NlclZlcnNpb24iOiAiMTU5LjAuODE1NC42IiwKICAicGxheXdyaWdodCI6ICIxLjY1LjEiLAogICJ2aWV3cG9ydCI6IHsKICAgICJ3aWR0aCI6IDE0NDAsCiAgICAiaGVpZ2h0IjogOTAwCiAgfSwKICAiYmFzZVVSTCI6ICJodHRwczovL3d3dy5zYXVjZWRlbW8uY29tIgp9"
+                    },
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "screenshots/05-TC-LP03-screenshot.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "41d3fd2474a19feb00a1-41825a106e50cda6ae46",
+          "file": "login.spec.ts",
+          "line": 21,
+          "column": 3
+        },
+        {
+          "title": "TC-LP03 | validates password empty",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 394,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T13:13:53.189Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "environment",
+                      "contentType": "application/json",
+                      "body": "ewogICJyZWNvcmRlZEF0IjogIjIwMjYtMTEtMzBUMTM6MTM6NTMuMTkxWiIsCiAgIm9zIjogIkRhcndpbiAyNy4wLjAgYXJtNjQiLAogICJub2RlIjogInYyMi4yLjAiLAogICJicm93c2VyIjogImNocm9taXVtIiwKICAiYnJvd3NlclZlcnNpb24iOiAiMTU5LjAuODE1NC42IiwKICAicGxheXdyaWdodCI6ICIxLjY1LjEiLAogICJ2aWV3cG9ydCI6IHsKICAgICJ3aWR0aCI6IDE0NDAsCiAgICAiaGVpZ2h0IjogOTAwCiAgfSwKICAiYmFzZVVSTCI6ICJodHRwczovL3d3dy5zYXVjZWRlbW8uY29tIgp9"
+                    },
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "screenshots/06-TC-LP03-screenshot.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "41d3fd2474a19feb00a1-ff0586fca941e43302ee",
+          "file": "login.spec.ts",
+          "line": 21,
+          "column": 3
+        },
+        {
+          "title": "TC-LP04 | locked account cannot log in",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 431,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-30T13:13:53.587Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "environment",
+                      "contentType": "application/json",
+                      "body": "ewogICJyZWNvcmRlZEF0IjogIjIwMjYtMTEtMzBUMTM6MTM6NTMuNTg5WiIsCiAgIm9zIjogIkRhcndpbiAyNy4wLjAgYXJtNjQiLAogICJub2RlIjogInYyMi4yLjAiLAogICJicm93c2VyIjogImNocm9taXVtIiwKICAiYnJvd3NlclZlcnNpb24iOiAiMTU5LjAuODE1NC42IiwKICAicGxheXdyaWdodCI6ICIxLjY1LjEiLAogICJ2aWV3cG9ydCI6IHsKICAgICJ3aWR0aCI6IDE0NDAsCiAgICAiaGVpZ2h0IjogOTAwCiAgfSwKICAiYmFzZVVSTCI6ICJodHRwczovL3d3dy5zYXVjZWRlbW8uY29tIgp9"
+                    },
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "screenshots/07-TC-LP04-screenshot.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "41d3fd2474a19feb00a1-eb56b212709f65e8541e",
+          "file": "login.spec.ts",
+          "line": 27,
+          "column": 1
+        },
+        {
+          "title": "TC-LP09 | logout prevents direct inventory access",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1963,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "Log out from the menu",
+                      "duration": 968
+                    },
+                    {
+                      "title": "Revisit the protected URL in the same browser context",
+                      "duration": 185
+                    }
+                  ],
+                  "startTime": "2026-11-30T13:13:54.022Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "environment",
+                      "contentType": "application/json",
+                      "body": "ewogICJyZWNvcmRlZEF0IjogIjIwMjYtMTEtMzBUMTM6MTM6NTQuMDI0WiIsCiAgIm9zIjogIkRhcndpbiAyNy4wLjAgYXJtNjQiLAogICJub2RlIjogInYyMi4yLjAiLAogICJicm93c2VyIjogImNocm9taXVtIiwKICAiYnJvd3NlclZlcnNpb24iOiAiMTU5LjAuODE1NC42IiwKICAicGxheXdyaWdodCI6ICIxLjY1LjEiLAogICJ2aWV3cG9ydCI6IHsKICAgICJ3aWR0aCI6IDE0NDAsCiAgICAiaGVpZ2h0IjogOTAwCiAgfSwKICAiYmFzZVVSTCI6ICJodHRwczovL3d3dy5zYXVjZWRlbW8uY29tIgp9"
+                    },
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "screenshots/08-TC-LP09-screenshot.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "41d3fd2474a19feb00a1-3000394e1198ef848e58",
+          "file": "login.spec.ts",
+          "line": 32,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "products.spec.ts",
+      "file": "products.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-LP05 | inventory information matches both product detail pages",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1252,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "Check Sauce Labs Backpack card and name link",
+                      "duration": 209
+                    },
+                    {
+                      "title": "Check Sauce Labs Bike Light card and name link",
+                      "duration": 134
+                    }
+                  ],
+                  "startTime": "2026-11-30T13:13:55.994Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "environment",
+                      "contentType": "application/json",
+                      "body": "ewogICJyZWNvcmRlZEF0IjogIjIwMjYtMTEtMzBUMTM6MTM6NTUuOTk3WiIsCiAgIm9zIjogIkRhcndpbiAyNy4wLjAgYXJtNjQiLAogICJub2RlIjogInYyMi4yLjAiLAogICJicm93c2VyIjogImNocm9taXVtIiwKICAiYnJvd3NlclZlcnNpb24iOiAiMTU5LjAuODE1NC42IiwKICAicGxheXdyaWdodCI6ICIxLjY1LjEiLAogICJ2aWV3cG9ydCI6IHsKICAgICJ3aWR0aCI6IDE0NDAsCiAgICAiaGVpZ2h0IjogOTAwCiAgfSwKICAiYmFzZVVSTCI6ICJodHRwczovL3d3dy5zYXVjZWRlbW8uY29tIgp9"
+                    },
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "screenshots/09-TC-LP05-screenshot.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "000c94276132c4f97581-2f216183fed449f59832",
+          "file": "products.spec.ts",
+          "line": 11,
+          "column": 1
+        },
+        {
+          "title": "TC-LP06 | add and remove Backpack on its detail page",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 960,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "Add from details and verify one cart item",
+                      "duration": 96
+                    },
+                    {
+                      "title": "Remove on details and verify the empty cart",
+                      "duration": 204
+                    }
+                  ],
+                  "startTime": "2026-11-30T13:13:57.252Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "environment",
+                      "contentType": "application/json",
+                      "body": "ewogICJyZWNvcmRlZEF0IjogIjIwMjYtMTEtMzBUMTM6MTM6NTcuMjU0WiIsCiAgIm9zIjogIkRhcndpbiAyNy4wLjAgYXJtNjQiLAogICJub2RlIjogInYyMi4yLjAiLAogICJicm93c2VyIjogImNocm9taXVtIiwKICAiYnJvd3NlclZlcnNpb24iOiAiMTU5LjAuODE1NC42IiwKICAicGxheXdyaWdodCI6ICIxLjY1LjEiLAogICJ2aWV3cG9ydCI6IHsKICAgICJ3aWR0aCI6IDE0NDAsCiAgICAiaGVpZ2h0IjogOTAwCiAgfSwKICAiYmFzZVVSTCI6ICJodHRwczovL3d3dy5zYXVjZWRlbW8uY29tIgp9"
+                    },
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "screenshots/10-TC-LP06-screenshot.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "000c94276132c4f97581-1b05b02f7bff7ece512a",
+          "file": "products.spec.ts",
+          "line": 22,
+          "column": 1
+        },
+        {
+          "title": "TC-LP07 | all four sort options preserve the complete inventory",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 835,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "Name (A to Z)",
+                      "duration": 14
+                    },
+                    {
+                      "title": "Name (Z to A)",
+                      "duration": 12
+                    },
+                    {
+                      "title": "Price (low to high)",
+                      "duration": 14
+                    },
+                    {
+                      "title": "Price (high to low)",
+                      "duration": 14
+                    }
+                  ],
+                  "startTime": "2026-11-30T13:13:58.220Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "environment",
+                      "contentType": "application/json",
+                      "body": "ewogICJyZWNvcmRlZEF0IjogIjIwMjYtMTEtMzBUMTM6MTM6NTguMjI1WiIsCiAgIm9zIjogIkRhcndpbiAyNy4wLjAgYXJtNjQiLAogICJub2RlIjogInYyMi4yLjAiLAogICJicm93c2VyIjogImNocm9taXVtIiwKICAiYnJvd3NlclZlcnNpb24iOiAiMTU5LjAuODE1NC42IiwKICAicGxheXdyaWdodCI6ICIxLjY1LjEiLAogICJ2aWV3cG9ydCI6IHsKICAgICJ3aWR0aCI6IDE0NDAsCiAgICAiaGVpZ2h0IjogOTAwCiAgfSwKICAiYmFzZVVSTCI6ICJodHRwczovL3d3dy5zYXVjZWRlbW8uY29tIgp9"
+                    },
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "screenshots/11-TC-LP07-screenshot.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "000c94276132c4f97581-4e94ac0a2f83875165bc",
+          "file": "products.spec.ts",
+          "line": 46,
+          "column": 1
+        },
+        {
+          "title": "TC-LP08 | All Items and closing the menu retain cart state",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3470,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "All Items returns from details to inventory",
+                      "duration": 965
+                    },
+                    {
+                      "title": "Close the menu without navigating",
+                      "duration": 1737
+                    }
+                  ],
+                  "startTime": "2026-11-30T13:13:59.062Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "environment",
+                      "contentType": "application/json",
+                      "body": "ewogICJyZWNvcmRlZEF0IjogIjIwMjYtMTEtMzBUMTM6MTM6NTkuMDY2WiIsCiAgIm9zIjogIkRhcndpbiAyNy4wLjAgYXJtNjQiLAogICJub2RlIjogInYyMi4yLjAiLAogICJicm93c2VyIjogImNocm9taXVtIiwKICAiYnJvd3NlclZlcnNpb24iOiAiMTU5LjAuODE1NC42IiwKICAicGxheXdyaWdodCI6ICIxLjY1LjEiLAogICJ2aWV3cG9ydCI6IHsKICAgICJ3aWR0aCI6IDE0NDAsCiAgICAiaGVpZ2h0IjogOTAwCiAgfSwKICAiYmFzZVVSTCI6ICJodHRwczovL3d3dy5zYXVjZWRlbW8uY29tIgp9"
+                    },
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "screenshots/12-TC-LP08-screenshot.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "000c94276132c4f97581-83616fc6ba3fe771ccb5",
+          "file": "products.spec.ts",
+          "line": 75,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "shared-checkout.spec.ts",
+      "file": "shared-checkout.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "CMP-01 | shared two-product checkout journey",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1364,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "Log in, add both products and check the cart",
+                      "duration": 889
+                    },
+                    {
+                      "title": "Enter Test Tester / 02600 and verify overview and totals",
+                      "duration": 195
+                    },
+                    {
+                      "title": "Finish the order and verify confirmation",
+                      "duration": 64
+                    },
+                    {
+                      "title": "Return home and prove the cart is empty",
+                      "duration": 132
+                    }
+                  ],
+                  "startTime": "2026-11-30T13:14:02.540Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "environment",
+                      "contentType": "application/json",
+                      "body": "ewogICJyZWNvcmRlZEF0IjogIjIwMjYtMTEtMzBUMTM6MTQ6MDIuNTQyWiIsCiAgIm9zIjogIkRhcndpbiAyNy4wLjAgYXJtNjQiLAogICJub2RlIjogInYyMi4yLjAiLAogICJicm93c2VyIjogImNocm9taXVtIiwKICAiYnJvd3NlclZlcnNpb24iOiAiMTU5LjAuODE1NC42IiwKICAicGxheXdyaWdodCI6ICIxLjY1LjEiLAogICJ2aWV3cG9ydCI6IHsKICAgICJ3aWR0aCI6IDE0NDAsCiAgICAiaGVpZ2h0IjogOTAwCiAgfSwKICAiYmFzZVVSTCI6ICJodHRwczovL3d3dy5zYXVjZWRlbW8uY29tIgp9"
+                    },
+                    {
+                      "name": "checkout-overview",
+                      "contentType": "image/png",
+                      "path": "screenshots/13-CMP-01-checkout-overview.png"
+                    },
+                    {
+                      "name": "order-confirmation",
+                      "contentType": "image/png",
+                      "path": "screenshots/13-CMP-01-order-confirmation.png"
+                    },
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "screenshots/13-CMP-01-screenshot.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0828db78a9c936b203f0-a7b6efc1166b6ba4e0cb",
+          "file": "shared-checkout.spec.ts",
+          "line": 5,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-11-30T13:13:48.861Z",
+    "duration": 15095.02,
+    "expected": 13,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

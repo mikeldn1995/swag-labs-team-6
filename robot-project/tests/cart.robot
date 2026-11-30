@@ -1,61 +1,40 @@
 *** Settings ***
 Resource         ../resources/common_keywords.robot
 Test Setup       Open Swag Labs And Log In
-Test Teardown    Close Browser
+Test Teardown    Capture Evidence And Close Browser
+Test Timeout     45 seconds
 
 *** Test Cases ***
-Add Two Products To Cart
-    [Documentation]    Verify that two selected products appear in the cart.
-    [Tags]    cart    positive
+TC-01 - Add Two Products To Cart
+    [Documentation]    Check each planned product, price and quantity, and badge 2.
+    [Tags]    TC-01    cart    positive    high
+    Add Both Products
+    Open Cart
+    Both Product Rows Should Match
+    Get Text    css=[data-test="shopping-cart-badge"]    ==    2
 
-    Click    css=[data-test="add-to-cart-sauce-labs-backpack"]
-    Click    css=[data-test="add-to-cart-sauce-labs-bike-light"]
-
-    Get Text    css=.shopping_cart_badge    ==    2
-
-    Click    css=.shopping_cart_link
-
-    Get Text    css=.title    ==    Your Cart
-    Get Element Count    css=.cart_item    ==    2
-    Get Text    css=.cart_list    *=    Sauce Labs Backpack
-    Get Text    css=.cart_list    *=    Sauce Labs Bike Light
-
-Remove Products From Cart
-    [Documentation]    Verify that removing products updates and empties the cart.
-    [Tags]    cart    positive
-
-    Click    css=[data-test="add-to-cart-sauce-labs-backpack"]
-    Click    css=[data-test="add-to-cart-sauce-labs-bike-light"]
-    Click    css=.shopping_cart_link
-
-    Click    css=[data-test="remove-sauce-labs-backpack"]
-
-    Get Element Count    css=.cart_item    ==    1
-    Get Text    css=.shopping_cart_badge    ==    1
-    Get Text    css=.cart_list    *=    Sauce Labs Bike Light
-    Get Element Count    css=[data-test="remove-sauce-labs-backpack"]    ==    0
-
+TC-02 - Remove Bike Light And Check Re-add Availability
+    [Documentation]    Remove Bike Light, retain Backpack, and check Bike Light can be added again.
+    [Tags]    TC-02    cart    positive    high
+    Add Both Products
+    Open Cart
+    Both Product Rows Should Match
     Click    css=[data-test="remove-sauce-labs-bike-light"]
+    Get Element Count    css=[data-test="inventory-item"]:has-text("${BIKE_LIGHT_NAME}")    ==    0
+    Cart Should Contain Only Backpack
+    Continue Shopping
+    Wait For Elements State    css=[data-test="add-to-cart-sauce-labs-bike-light"]    visible
+    Wait For Elements State    css=[data-test="add-to-cart-sauce-labs-bike-light"]    enabled
+    Get Text    css=[data-test="add-to-cart-sauce-labs-bike-light"]    ==    Add to cart
+    Get Text    css=[data-test="shopping-cart-badge"]    ==    1
 
-    Get Element Count    css=.cart_item    ==    0
-    Get Element Count    css=.shopping_cart_badge    ==    0
-
-Cart Retains Products After Continue Shopping
-    [Documentation]    Verify that products remain after returning to Products.
-    [Tags]    cart    positive
-
-    Click    css=[data-test="add-to-cart-sauce-labs-backpack"]
-    Click    css=[data-test="add-to-cart-sauce-labs-bike-light"]
-    Click    css=.shopping_cart_link
-
-    Click    css=[data-test="continue-shopping"]
-
-    Get Text    css=.title    ==    Products
-    Get Text    css=.shopping_cart_badge    ==    2
-
-    Click    css=.shopping_cart_link
-
-    Get Text    css=.title    ==    Your Cart
-    Get Element Count    css=.cart_item    ==    2
-    Get Text    css=.cart_list    *=    Sauce Labs Backpack
-    Get Text    css=.cart_list    *=    Sauce Labs Bike Light
+TC-03 - Retain Backpack After Continue Shopping
+    [Documentation]    Verify Backpack quantity 1, price and badge after navigating back and forth.
+    [Tags]    TC-03    cart    positive    medium
+    Add Backpack
+    Open Cart
+    Cart Should Contain Only Backpack
+    Continue Shopping
+    Get Text    css=[data-test="shopping-cart-badge"]    ==    1
+    Open Cart
+    Cart Should Contain Only Backpack

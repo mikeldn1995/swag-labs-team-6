@@ -1,0 +1,2061 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.5.1 (Python 3.12.14 on darwin)" generated="2026-11-30T13:08:33.222881" rpa="false" schemaversion="5">
+<suite id="s1" name="Tests" source="/private/tmp/swag-robot-baseline/robot-project/tests">
+<suite id="s1-s1" name="Cart" source="/private/tmp/swag-robot-baseline/robot-project/tests/cart.robot">
+<test id="s1-s1-t1" name="Add Two Products To Cart" line="7">
+<kw name="Open Swag Labs And Log In" owner="common_keywords" type="SETUP">
+<kw name="New Browser" owner="Browser">
+<msg time="2026-11-30T13:08:33.320051" level="INFO">{"browser": "chromium", "headless": false, "chromiumSandbox": false, "devtools": false, "handleSIGHUP": true, "handleSIGINT": true, "handleSIGTERM": true, "slowMo": 0.0, "timeout": 30000.0, "tracesDir": "/private/tmp/swag-robot-baseline-run/browser/traces/temp/6ae11e1f-46a4-48f5-ba47-ab3f800e33b7"}</msg>
+<msg time="2026-11-30T13:08:33.320985" level="INFO">Starting Browser process /private/tmp/swag-robot-venv/lib/python3.12/site-packages/BrowserBatteries/bin/wrapper/index.js using at 127.0.0.1:64433</msg>
+<msg time="2026-11-30T13:08:36.913794" level="INFO">Successfully created browser with options: {"browser":"chromium","headless":false,"chromiumSandbox":false,"devtools":false,"handleSIGHUP":true,"handleSIGINT":true,"handleSIGTERM":true,"slowMo":0,"timeout":30000,"tracesDir":"/private/tmp/swag-robot-baseline-run/browser/traces/temp/6ae11e1f-46a4-48f5-ba47-ab3f800e33b7"}</msg>
+<arg>chromium</arg>
+<arg>headless=False</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Create a new playwright Browser with specified options.</doc>
+<status status="PASS" start="2026-11-30T13:08:33.319724" elapsed="3.594342"/>
+</kw>
+<kw name="New Context" owner="Browser">
+<msg time="2026-11-30T13:08:36.915852" level="INFO">{
+  "acceptDownloads": true,
+  "bypassCSP": false,
+  "forcedColors": "none",
+  "ignoreHTTPSErrors": false,
+  "javaScriptEnabled": true,
+  "offline": false,
+  "reducedMotion": "no-preference",
+  "serviceWorkers": "allow",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  }
+}</msg>
+<msg time="2026-11-30T13:08:36.927859" level="INFO">Successfully created context. </msg>
+<msg time="2026-11-30T13:08:36.927917" level="INFO">{'acceptDownloads': True, 'bypassCSP': False, 'forcedColors': 'none', 'ignoreHTTPSErrors': False, 'javaScriptEnabled': True, 'offline': False, 'reducedMotion': 'no-preference', 'serviceWorkers': 'allow', 'viewport': {'width': 1280, 'height': 720}}</msg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Create a new BrowserContext with specified options.</doc>
+<status status="PASS" start="2026-11-30T13:08:36.914467" elapsed="0.013501"/>
+</kw>
+<kw name="New Page" owner="Browser">
+<msg time="2026-11-30T13:08:38.172154" level="INFO">Successfully initialized new page object and opened url: https://www.saucedemo.com/</msg>
+<arg>${BASE_URL}</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Open a new Page.</doc>
+<status status="PASS" start="2026-11-30T13:08:36.928111" elapsed="1.244586"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-11-30T13:08:38.173679" level="INFO">Fills the text 'standard_user' in the given field.</msg>
+<arg>css=[data-test="username"]</arg>
+<arg>${USERNAME}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:38.173039" elapsed="0.033852"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-11-30T13:08:38.207370" level="INFO">Fills the text 'secret_sauce' in the given field.</msg>
+<arg>css=[data-test="password"]</arg>
+<arg>${PASSWORD}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:38.207041" elapsed="0.010443"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-11-30T13:08:38.217963" level="INFO">Clicks the element 'css=[data-test="login-button"]'.</msg>
+<arg>css=[data-test="login-button"]</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:38.217632" elapsed="0.372239"/>
+</kw>
+<kw name="Get Text" owner="Browser">
+<msg time="2026-11-30T13:08:38.625800" level="INFO">Text: ['Products']</msg>
+<arg>css=.title</arg>
+<arg>==</arg>
+<arg>Products</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:38.590025" elapsed="0.035852"/>
+</kw>
+<status status="PASS" start="2026-11-30T13:08:33.319347" elapsed="5.306629"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-11-30T13:08:38.626389" level="INFO">Clicks the element 'css=[data-test="add-to-cart-sauce-labs-backpack"]'.</msg>
+<arg>css=[data-test="add-to-cart-sauce-labs-backpack"]</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:38.626108" elapsed="0.208982"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-11-30T13:08:38.835509" level="INFO">Clicks the element 'css=[data-test="add-to-cart-sauce-labs-bike-light"]'.</msg>
+<arg>css=[data-test="add-to-cart-sauce-labs-bike-light"]</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:38.835231" elapsed="0.460786"/>
+</kw>
+<kw name="Get Text" owner="Browser">
+<msg time="2026-11-30T13:08:39.302296" level="INFO">Text: ['2']</msg>
+<arg>css=.shopping_cart_badge</arg>
+<arg>==</arg>
+<arg>2</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:39.296288" elapsed="0.006078"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-11-30T13:08:39.302736" level="INFO">Clicks the element 'css=.shopping_cart_link'.</msg>
+<arg>css=.shopping_cart_link</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:39.302480" elapsed="0.034124"/>
+</kw>
+<kw name="Get Text" owner="Browser">
+<msg time="2026-11-30T13:08:39.357681" level="INFO">Text: ['Your Cart']</msg>
+<arg>css=.title</arg>
+<arg>==</arg>
+<arg>Your Cart</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:39.336775" elapsed="0.020982"/>
+</kw>
+<kw name="Get Element Count" owner="Browser">
+<arg>css=.cart_item</arg>
+<arg>==</arg>
+<arg>2</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns the count of elements found with ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:39.357863" elapsed="0.002170"/>
+</kw>
+<kw name="Get Text" owner="Browser">
+<msg time="2026-11-30T13:08:39.364188" level="INFO">Text: ["QTYDescription\n1\nSauce Labs Backpack\ncarry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection.\n$29.99\nRemove\n1\nSauce Labs Bike Light\nA red light isn't the desired state in testing but it sure helps when riding your bike at night. Water-resistant with 3 lighting modes, 1 AAA battery included.\n$9.99\nRemove"]</msg>
+<arg>css=.cart_list</arg>
+<arg>*=</arg>
+<arg>Sauce Labs Backpack</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:39.360175" elapsed="0.004073"/>
+</kw>
+<kw name="Get Text" owner="Browser">
+<msg time="2026-11-30T13:08:39.368445" level="INFO">Text: ["QTYDescription\n1\nSauce Labs Backpack\ncarry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection.\n$29.99\nRemove\n1\nSauce Labs Bike Light\nA red light isn't the desired state in testing but it sure helps when riding your bike at night. Water-resistant with 3 lighting modes, 1 AAA battery included.\n$9.99\nRemove"]</msg>
+<arg>css=.cart_list</arg>
+<arg>*=</arg>
+<arg>Sauce Labs Bike Light</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:39.364371" elapsed="0.004243"/>
+</kw>
+<kw name="Close Browser" owner="Browser" type="TEARDOWN">
+<msg time="2026-11-30T13:08:39.469257" level="INFO">Closed browser</msg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-11-30T13:08:39.368774" elapsed="0.100657"/>
+</kw>
+<doc>Verify that two selected products appear in the cart.</doc>
+<tag>cart</tag>
+<tag>positive</tag>
+<status status="PASS" start="2026-11-30T13:08:33.318864" elapsed="6.150654"/>
+</test>
+<test id="s1-s1-t2" name="Remove Products From Cart" line="23">
+<kw name="Open Swag Labs And Log In" owner="common_keywords" type="SETUP">
+<kw name="New Browser" owner="Browser">
+<msg time="2026-11-30T13:08:39.477221" level="INFO">{"browser": "chromium", "headless": false, "chromiumSandbox": false, "devtools": false, "handleSIGHUP": true, "handleSIGINT": true, "handleSIGTERM": true, "slowMo": 0.0, "timeout": 30000.0, "tracesDir": "/private/tmp/swag-robot-baseline-run/browser/traces/temp/bcb88145-5319-4ef8-8b47-978b7e139542"}</msg>
+<msg time="2026-11-30T13:08:39.689985" level="INFO">Successfully created browser with options: {"browser":"chromium","headless":false,"chromiumSandbox":false,"devtools":false,"handleSIGHUP":true,"handleSIGINT":true,"handleSIGTERM":true,"slowMo":0,"timeout":30000,"tracesDir":"/private/tmp/swag-robot-baseline-run/browser/traces/temp/bcb88145-5319-4ef8-8b47-978b7e139542"}</msg>
+<arg>chromium</arg>
+<arg>headless=False</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Create a new playwright Browser with specified options.</doc>
+<status status="PASS" start="2026-11-30T13:08:39.476819" elapsed="0.213280"/>
+</kw>
+<kw name="New Context" owner="Browser">
+<msg time="2026-11-30T13:08:39.690915" level="INFO">{
+  "acceptDownloads": true,
+  "bypassCSP": false,
+  "forcedColors": "none",
+  "ignoreHTTPSErrors": false,
+  "javaScriptEnabled": true,
+  "offline": false,
+  "reducedMotion": "no-preference",
+  "serviceWorkers": "allow",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  }
+}</msg>
+<msg time="2026-11-30T13:08:39.697714" level="INFO">Successfully created context. </msg>
+<msg time="2026-11-30T13:08:39.697758" level="INFO">{'acceptDownloads': True, 'bypassCSP': False, 'forcedColors': 'none', 'ignoreHTTPSErrors': False, 'javaScriptEnabled': True, 'offline': False, 'reducedMotion': 'no-preference', 'serviceWorkers': 'allow', 'viewport': {'width': 1280, 'height': 720}}</msg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Create a new BrowserContext with specified options.</doc>
+<status status="PASS" start="2026-11-30T13:08:39.690381" elapsed="0.007418"/>
+</kw>
+<kw name="New Page" owner="Browser">
+<msg time="2026-11-30T13:08:40.206613" level="INFO">Successfully initialized new page object and opened url: https://www.saucedemo.com/</msg>
+<arg>${BASE_URL}</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Open a new Page.</doc>
+<status status="PASS" start="2026-11-30T13:08:39.697910" elapsed="0.508925"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-11-30T13:08:40.207415" level="INFO">Fills the text 'standard_user' in the given field.</msg>
+<arg>css=[data-test="username"]</arg>
+<arg>${USERNAME}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:40.207002" elapsed="0.028557"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-11-30T13:08:40.236161" level="INFO">Fills the text 'secret_sauce' in the given field.</msg>
+<arg>css=[data-test="password"]</arg>
+<arg>${PASSWORD}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:40.235725" elapsed="0.014806"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-11-30T13:08:40.251048" level="INFO">Clicks the element 'css=[data-test="login-button"]'.</msg>
+<arg>css=[data-test="login-button"]</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:40.250683" elapsed="0.038286"/>
+</kw>
+<kw name="Get Text" owner="Browser">
+<msg time="2026-11-30T13:08:40.327069" level="INFO">Text: ['Products']</msg>
+<arg>css=.title</arg>
+<arg>==</arg>
+<arg>Products</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:40.289145" elapsed="0.038003"/>
+</kw>
+<status status="PASS" start="2026-11-30T13:08:39.476495" elapsed="0.850733"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-11-30T13:08:40.327631" level="INFO">Clicks the element 'css=[data-test="add-to-cart-sauce-labs-backpack"]'.</msg>
+<arg>css=[data-test="add-to-cart-sauce-labs-backpack"]</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:40.327346" elapsed="0.024575"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-11-30T13:08:40.352348" level="INFO">Clicks the element 'css=[data-test="add-to-cart-sauce-labs-bike-light"]'.</msg>
+<arg>css=[data-test="add-to-cart-sauce-labs-bike-light"]</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:40.352061" elapsed="0.032910"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-11-30T13:08:40.385553" level="INFO">Clicks the element 'css=.shopping_cart_link'.</msg>
+<arg>css=.shopping_cart_link</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:40.385164" elapsed="0.033788"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-11-30T13:08:40.419470" level="INFO">Clicks the element 'css=[data-test="remove-sauce-labs-backpack"]'.</msg>
+<arg>css=[data-test="remove-sauce-labs-backpack"]</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:40.419118" elapsed="0.099330"/>
+</kw>
+<kw name="Get Element Count" owner="Browser">
+<arg>css=.cart_item</arg>
+<arg>==</arg>
+<arg>1</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns the count of elements found with ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:40.518647" elapsed="0.002730"/>
+</kw>
+<kw name="Get Text" owner="Browser">
+<msg time="2026-11-30T13:08:40.526763" level="INFO">Text: ['1']</msg>
+<arg>css=.shopping_cart_badge</arg>
+<arg>==</arg>
+<arg>1</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:40.521512" elapsed="0.005328"/>
+</kw>
+<kw name="Get Text" owner="Browser">
+<msg time="2026-11-30T13:08:40.534470" level="INFO">Text: ["QTYDescription\n1\nSauce Labs Bike Light\nA red light isn't the desired state in testing but it sure helps when riding your bike at night. Water-resistant with 3 lighting modes, 1 AAA battery included.\n$9.99\nRemove"]</msg>
+<arg>css=.cart_list</arg>
+<arg>*=</arg>
+<arg>Sauce Labs Bike Light</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:40.526988" elapsed="0.007583"/>
+</kw>
+<kw name="Get Element Count" owner="Browser">
+<arg>css=[data-test="remove-sauce-labs-backpack"]</arg>
+<arg>==</arg>
+<arg>0</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns the count of elements found with ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:40.534741" elapsed="0.002421"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-11-30T13:08:40.537604" level="INFO">Clicks the element 'css=[data-test="remove-sauce-labs-bike-light"]'.</msg>
+<arg>css=[data-test="remove-sauce-labs-bike-light"]</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:40.537342" elapsed="0.031032"/>
+</kw>
+<kw name="Get Element Count" owner="Browser">
+<arg>css=.cart_item</arg>
+<arg>==</arg>
+<arg>0</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns the count of elements found with ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:40.568558" elapsed="0.002485"/>
+</kw>
+<kw name="Get Element Count" owner="Browser">
+<arg>css=.shopping_cart_badge</arg>
+<arg>==</arg>
+<arg>0</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns the count of elements found with ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:40.571154" elapsed="0.001846"/>
+</kw>
+<kw name="Close Browser" owner="Browser" type="TEARDOWN">
+<msg time="2026-11-30T13:08:40.674349" level="INFO">Closed browser</msg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-11-30T13:08:40.573160" elapsed="0.101300"/>
+</kw>
+<doc>Verify that removing products updates and empties the cart.</doc>
+<tag>cart</tag>
+<tag>positive</tag>
+<status status="PASS" start="2026-11-30T13:08:39.473832" elapsed="1.200686"/>
+</test>
+<test id="s1-s1-t3" name="Cart Retains Products After Continue Shopping" line="43">
+<kw name="Open Swag Labs And Log In" owner="common_keywords" type="SETUP">
+<kw name="New Browser" owner="Browser">
+<msg time="2026-11-30T13:08:40.680486" level="INFO">{"browser": "chromium", "headless": false, "chromiumSandbox": false, "devtools": false, "handleSIGHUP": true, "handleSIGINT": true, "handleSIGTERM": true, "slowMo": 0.0, "timeout": 30000.0, "tracesDir": "/private/tmp/swag-robot-baseline-run/browser/traces/temp/63fbca17-1640-4e1a-9962-ed86a14f73ae"}</msg>
+<msg time="2026-11-30T13:08:40.890370" level="INFO">Successfully created browser with options: {"browser":"chromium","headless":false,"chromiumSandbox":false,"devtools":false,"handleSIGHUP":true,"handleSIGINT":true,"handleSIGTERM":true,"slowMo":0,"timeout":30000,"tracesDir":"/private/tmp/swag-robot-baseline-run/browser/traces/temp/63fbca17-1640-4e1a-9962-ed86a14f73ae"}</msg>
+<arg>chromium</arg>
+<arg>headless=False</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Create a new playwright Browser with specified options.</doc>
+<status status="PASS" start="2026-11-30T13:08:40.680075" elapsed="0.210410"/>
+</kw>
+<kw name="New Context" owner="Browser">
+<msg time="2026-11-30T13:08:40.891925" level="INFO">{
+  "acceptDownloads": true,
+  "bypassCSP": false,
+  "forcedColors": "none",
+  "ignoreHTTPSErrors": false,
+  "javaScriptEnabled": true,
+  "offline": false,
+  "reducedMotion": "no-preference",
+  "serviceWorkers": "allow",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  }
+}</msg>
+<msg time="2026-11-30T13:08:40.897558" level="INFO">Successfully created context. </msg>
+<msg time="2026-11-30T13:08:40.897604" level="INFO">{'acceptDownloads': True, 'bypassCSP': False, 'forcedColors': 'none', 'ignoreHTTPSErrors': False, 'javaScriptEnabled': True, 'offline': False, 'reducedMotion': 'no-preference', 'serviceWorkers': 'allow', 'viewport': {'width': 1280, 'height': 720}}</msg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Create a new BrowserContext with specified options.</doc>
+<status status="PASS" start="2026-11-30T13:08:40.890877" elapsed="0.006766"/>
+</kw>
+<kw name="New Page" owner="Browser">
+<msg time="2026-11-30T13:08:41.704299" level="INFO">Successfully initialized new page object and opened url: https://www.saucedemo.com/</msg>
+<arg>${BASE_URL}</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Open a new Page.</doc>
+<status status="PASS" start="2026-11-30T13:08:40.897789" elapsed="0.806745"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-11-30T13:08:41.705337" level="INFO">Fills the text 'standard_user' in the given field.</msg>
+<arg>css=[data-test="username"]</arg>
+<arg>${USERNAME}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:41.704758" elapsed="0.031866"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-11-30T13:08:41.737182" level="INFO">Fills the text 'secret_sauce' in the given field.</msg>
+<arg>css=[data-test="password"]</arg>
+<arg>${PASSWORD}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:41.736797" elapsed="0.016463"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-11-30T13:08:41.753654" level="INFO">Clicks the element 'css=[data-test="login-button"]'.</msg>
+<arg>css=[data-test="login-button"]</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:41.753386" elapsed="0.035819"/>
+</kw>
+<kw name="Get Text" owner="Browser">
+<msg time="2026-11-30T13:08:41.828601" level="INFO">Text: ['Products']</msg>
+<arg>css=.title</arg>
+<arg>==</arg>
+<arg>Products</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:41.789378" elapsed="0.039304"/>
+</kw>
+<status status="PASS" start="2026-11-30T13:08:40.679819" elapsed="1.148938"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-11-30T13:08:41.829155" level="INFO">Clicks the element 'css=[data-test="add-to-cart-sauce-labs-backpack"]'.</msg>
+<arg>css=[data-test="add-to-cart-sauce-labs-backpack"]</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:41.828867" elapsed="0.039164"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-11-30T13:08:41.868536" level="INFO">Clicks the element 'css=[data-test="add-to-cart-sauce-labs-bike-light"]'.</msg>
+<arg>css=[data-test="add-to-cart-sauce-labs-bike-light"]</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:41.868184" elapsed="0.033193"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-11-30T13:08:41.901862" level="INFO">Clicks the element 'css=.shopping_cart_link'.</msg>
+<arg>css=.shopping_cart_link</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:41.901528" elapsed="0.033189"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-11-30T13:08:41.935191" level="INFO">Clicks the element 'css=[data-test="continue-shopping"]'.</msg>
+<arg>css=[data-test="continue-shopping"]</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:41.934851" elapsed="0.050821"/>
+</kw>
+<kw name="Get Text" owner="Browser">
+<msg time="2026-11-30T13:08:42.007294" level="INFO">Text: ['Products']</msg>
+<arg>css=.title</arg>
+<arg>==</arg>
+<arg>Products</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:41.985827" elapsed="0.021535"/>
+</kw>
+<kw name="Get Text" owner="Browser">
+<msg time="2026-11-30T13:08:42.011567" level="INFO">Text: ['2']</msg>
+<arg>css=.shopping_cart_badge</arg>
+<arg>==</arg>
+<arg>2</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:42.007494" elapsed="0.004130"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-11-30T13:08:42.012005" level="INFO">Clicks the element 'css=.shopping_cart_link'.</msg>
+<arg>css=.shopping_cart_link</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:42.011738" elapsed="0.041401"/>
+</kw>
+<kw name="Get Text" owner="Browser">
+<msg time="2026-11-30T13:08:42.075317" level="INFO">Text: ['Your Cart']</msg>
+<arg>css=.title</arg>
+<arg>==</arg>
+<arg>Your Cart</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:42.053312" elapsed="0.022080"/>
+</kw>
+<kw name="Get Element Count" owner="Browser">
+<arg>css=.cart_item</arg>
+<arg>==</arg>
+<arg>2</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns the count of elements found with ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:42.075530" elapsed="0.002010"/>
+</kw>
+<kw name="Get Text" owner="Browser">
+<msg time="2026-11-30T13:08:42.082085" level="INFO">Text: ["QTYDescription\n1\nSauce Labs Backpack\ncarry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection.\n$29.99\nRemove\n1\nSauce Labs Bike Light\nA red light isn't the desired state in testing but it sure helps when riding your bike at night. Water-resistant with 3 lighting modes, 1 AAA battery included.\n$9.99\nRemove"]</msg>
+<arg>css=.cart_list</arg>
+<arg>*=</arg>
+<arg>Sauce Labs Backpack</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:42.077714" elapsed="0.004438"/>
+</kw>
+<kw name="Get Text" owner="Browser">
+<msg time="2026-11-30T13:08:42.085817" level="INFO">Text: ["QTYDescription\n1\nSauce Labs Backpack\ncarry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection.\n$29.99\nRemove\n1\nSauce Labs Bike Light\nA red light isn't the desired state in testing but it sure helps when riding your bike at night. Water-resistant with 3 lighting modes, 1 AAA battery included.\n$9.99\nRemove"]</msg>
+<arg>css=.cart_list</arg>
+<arg>*=</arg>
+<arg>Sauce Labs Bike Light</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:42.082281" elapsed="0.003601"/>
+</kw>
+<kw name="Close Browser" owner="Browser" type="TEARDOWN">
+<msg time="2026-11-30T13:08:42.163491" level="INFO">Closed browser</msg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-11-30T13:08:42.086048" elapsed="0.077555"/>
+</kw>
+<doc>Verify that products remain after returning to Products.</doc>
+<tag>cart</tag>
+<tag>positive</tag>
+<status status="PASS" start="2026-11-30T13:08:40.677721" elapsed="1.485979"/>
+</test>
+<status status="PASS" start="2026-11-30T13:08:33.237675" elapsed="8.929236"/>
+</suite>
+<suite id="s1-s2" name="Checkout" source="/private/tmp/swag-robot-baseline/robot-project/tests/checkout.robot">
+<test id="s1-s2-t1" name="Checkout Rejects Missing First Name" line="7">
+<kw name="Open Swag Labs And Log In" owner="common_keywords" type="SETUP">
+<kw name="New Browser" owner="Browser">
+<msg time="2026-11-30T13:08:42.175263" level="INFO">{"browser": "chromium", "headless": false, "chromiumSandbox": false, "devtools": false, "handleSIGHUP": true, "handleSIGINT": true, "handleSIGTERM": true, "slowMo": 0.0, "timeout": 30000.0, "tracesDir": "/private/tmp/swag-robot-baseline-run/browser/traces/temp/586ac0a1-d784-46b6-bf1f-6a41fa8194a7"}</msg>
+<msg time="2026-11-30T13:08:42.388836" level="INFO">Successfully created browser with options: {"browser":"chromium","headless":false,"chromiumSandbox":false,"devtools":false,"handleSIGHUP":true,"handleSIGINT":true,"handleSIGTERM":true,"slowMo":0,"timeout":30000,"tracesDir":"/private/tmp/swag-robot-baseline-run/browser/traces/temp/586ac0a1-d784-46b6-bf1f-6a41fa8194a7"}</msg>
+<arg>chromium</arg>
+<arg>headless=False</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Create a new playwright Browser with specified options.</doc>
+<status status="PASS" start="2026-11-30T13:08:42.174894" elapsed="0.214088"/>
+</kw>
+<kw name="New Context" owner="Browser">
+<msg time="2026-11-30T13:08:42.390573" level="INFO">{
+  "acceptDownloads": true,
+  "bypassCSP": false,
+  "forcedColors": "none",
+  "ignoreHTTPSErrors": false,
+  "javaScriptEnabled": true,
+  "offline": false,
+  "reducedMotion": "no-preference",
+  "serviceWorkers": "allow",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  }
+}</msg>
+<msg time="2026-11-30T13:08:42.397477" level="INFO">Successfully created context. </msg>
+<msg time="2026-11-30T13:08:42.397534" level="INFO">{'acceptDownloads': True, 'bypassCSP': False, 'forcedColors': 'none', 'ignoreHTTPSErrors': False, 'javaScriptEnabled': True, 'offline': False, 'reducedMotion': 'no-preference', 'serviceWorkers': 'allow', 'viewport': {'width': 1280, 'height': 720}}</msg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Create a new BrowserContext with specified options.</doc>
+<status status="PASS" start="2026-11-30T13:08:42.389576" elapsed="0.008003"/>
+</kw>
+<kw name="New Page" owner="Browser">
+<msg time="2026-11-30T13:08:43.472952" level="INFO">Successfully initialized new page object and opened url: https://www.saucedemo.com/</msg>
+<arg>${BASE_URL}</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Open a new Page.</doc>
+<status status="PASS" start="2026-11-30T13:08:42.397707" elapsed="1.075511"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-11-30T13:08:43.474048" level="INFO">Fills the text 'standard_user' in the given field.</msg>
+<arg>css=[data-test="username"]</arg>
+<arg>${USERNAME}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:43.473453" elapsed="0.036341"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-11-30T13:08:43.510527" level="INFO">Fills the text 'secret_sauce' in the given field.</msg>
+<arg>css=[data-test="password"]</arg>
+<arg>${PASSWORD}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:43.510030" elapsed="0.023531"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-11-30T13:08:43.534168" level="INFO">Clicks the element 'css=[data-test="login-button"]'.</msg>
+<arg>css=[data-test="login-button"]</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:43.533767" elapsed="0.072608"/>
+</kw>
+<kw name="Get Text" owner="Browser">
+<msg time="2026-11-30T13:08:43.641173" level="INFO">Text: ['Products']</msg>
+<arg>css=.title</arg>
+<arg>==</arg>
+<arg>Products</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:43.606555" elapsed="0.034696"/>
+</kw>
+<status status="PASS" start="2026-11-30T13:08:42.174652" elapsed="1.466674"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-11-30T13:08:43.641846" level="INFO">Clicks the element 'css=[data-test="add-to-cart-sauce-labs-backpack"]'.</msg>
+<arg>css=[data-test="add-to-cart-sauce-labs-backpack"]</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:43.641465" elapsed="0.026402"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-11-30T13:08:43.668396" level="INFO">Clicks the element 'css=.shopping_cart_link'.</msg>
+<arg>css=.shopping_cart_link</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:43.668033" elapsed="0.033523"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-11-30T13:08:43.702048" level="INFO">Clicks the element 'css=[data-test="checkout"]'.</msg>
+<arg>css=[data-test="checkout"]</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:43.701753" elapsed="0.050716"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-11-30T13:08:43.753053" level="INFO">Fills the text 'Magar' in the given field.</msg>
+<arg>css=[data-test="lastName"]</arg>
+<arg>${CUSTOMER_LAST_NAME}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:43.752645" elapsed="0.027094"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-11-30T13:08:43.780601" level="INFO">Fills the text '00100' in the given field.</msg>
+<arg>css=[data-test="postalCode"]</arg>
+<arg>${CUSTOMER_POSTAL_CODE}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:43.780028" elapsed="0.006732"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-11-30T13:08:43.787334" level="INFO">Clicks the element 'css=[data-test="continue"]'.</msg>
+<arg>css=[data-test="continue"]</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:43.786934" elapsed="0.036036"/>
+</kw>
+<kw name="Get Text" owner="Browser">
+<msg time="2026-11-30T13:08:43.827934" level="INFO">Text: ['Error: First Name is required']</msg>
+<arg>css=[data-test="error"]</arg>
+<arg>*=</arg>
+<arg>First Name is required</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:43.823143" elapsed="0.004854"/>
+</kw>
+<kw name="Get Url" owner="Browser">
+<arg>==</arg>
+<arg>${BASE_URL}checkout-step-one.html</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns the current URL.</doc>
+<status status="PASS" start="2026-11-30T13:08:43.828116" elapsed="0.001415"/>
+</kw>
+<kw name="Close Browser" owner="Browser" type="TEARDOWN">
+<msg time="2026-11-30T13:08:43.920979" level="INFO">Closed browser</msg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-11-30T13:08:43.829731" elapsed="0.091356"/>
+</kw>
+<doc>Verify that checkout requires a first name.</doc>
+<tag>checkout</tag>
+<tag>negative</tag>
+<status status="PASS" start="2026-11-30T13:08:42.172952" elapsed="1.748190"/>
+</test>
+<test id="s1-s2-t2" name="Complete Checkout With Valid Information" line="22">
+<kw name="Open Swag Labs And Log In" owner="common_keywords" type="SETUP">
+<kw name="New Browser" owner="Browser">
+<msg time="2026-11-30T13:08:43.927320" level="INFO">{"browser": "chromium", "headless": false, "chromiumSandbox": false, "devtools": false, "handleSIGHUP": true, "handleSIGINT": true, "handleSIGTERM": true, "slowMo": 0.0, "timeout": 30000.0, "tracesDir": "/private/tmp/swag-robot-baseline-run/browser/traces/temp/15deda8c-860f-4ede-93ab-ccb6669c1d0b"}</msg>
+<msg time="2026-11-30T13:08:44.127305" level="INFO">Successfully created browser with options: {"browser":"chromium","headless":false,"chromiumSandbox":false,"devtools":false,"handleSIGHUP":true,"handleSIGINT":true,"handleSIGTERM":true,"slowMo":0,"timeout":30000,"tracesDir":"/private/tmp/swag-robot-baseline-run/browser/traces/temp/15deda8c-860f-4ede-93ab-ccb6669c1d0b"}</msg>
+<arg>chromium</arg>
+<arg>headless=False</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Create a new playwright Browser with specified options.</doc>
+<status status="PASS" start="2026-11-30T13:08:43.926888" elapsed="0.201229"/>
+</kw>
+<kw name="New Context" owner="Browser">
+<msg time="2026-11-30T13:08:44.131138" level="INFO">{
+  "acceptDownloads": true,
+  "bypassCSP": false,
+  "forcedColors": "none",
+  "ignoreHTTPSErrors": false,
+  "javaScriptEnabled": true,
+  "offline": false,
+  "reducedMotion": "no-preference",
+  "serviceWorkers": "allow",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  }
+}</msg>
+<msg time="2026-11-30T13:08:44.137654" level="INFO">Successfully created context. </msg>
+<msg time="2026-11-30T13:08:44.137699" level="INFO">{'acceptDownloads': True, 'bypassCSP': False, 'forcedColors': 'none', 'ignoreHTTPSErrors': False, 'javaScriptEnabled': True, 'offline': False, 'reducedMotion': 'no-preference', 'serviceWorkers': 'allow', 'viewport': {'width': 1280, 'height': 720}}</msg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Create a new BrowserContext with specified options.</doc>
+<status status="PASS" start="2026-11-30T13:08:44.128904" elapsed="0.008837"/>
+</kw>
+<kw name="New Page" owner="Browser">
+<msg time="2026-11-30T13:08:44.922430" level="INFO">Successfully initialized new page object and opened url: https://www.saucedemo.com/</msg>
+<arg>${BASE_URL}</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Open a new Page.</doc>
+<status status="PASS" start="2026-11-30T13:08:44.137862" elapsed="0.784838"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-11-30T13:08:44.923511" level="INFO">Fills the text 'standard_user' in the given field.</msg>
+<arg>css=[data-test="username"]</arg>
+<arg>${USERNAME}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:44.922937" elapsed="0.035410"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-11-30T13:08:44.959050" level="INFO">Fills the text 'secret_sauce' in the given field.</msg>
+<arg>css=[data-test="password"]</arg>
+<arg>${PASSWORD}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:44.958573" elapsed="0.012362"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-11-30T13:08:44.971599" level="INFO">Clicks the element 'css=[data-test="login-button"]'.</msg>
+<arg>css=[data-test="login-button"]</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:44.971127" elapsed="0.036465"/>
+</kw>
+<kw name="Get Text" owner="Browser">
+<msg time="2026-11-30T13:08:45.043559" level="INFO">Text: ['Products']</msg>
+<arg>css=.title</arg>
+<arg>==</arg>
+<arg>Products</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:45.007766" elapsed="0.035864"/>
+</kw>
+<status status="PASS" start="2026-11-30T13:08:43.926594" elapsed="1.117102"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-11-30T13:08:45.044090" level="INFO">Clicks the element 'css=[data-test="add-to-cart-sauce-labs-backpack"]'.</msg>
+<arg>css=[data-test="add-to-cart-sauce-labs-backpack"]</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:45.043799" elapsed="0.023579"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-11-30T13:08:45.067809" level="INFO">Clicks the element 'css=.shopping_cart_link'.</msg>
+<arg>css=.shopping_cart_link</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:45.067516" elapsed="0.034386"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-11-30T13:08:45.102446" level="INFO">Clicks the element 'css=[data-test="checkout"]'.</msg>
+<arg>css=[data-test="checkout"]</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:45.102051" elapsed="0.050005"/>
+</kw>
+<kw name="Enter Checkout Information" owner="common_keywords">
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-11-30T13:08:45.152957" level="INFO">Fills the text 'Suman' in the given field.</msg>
+<arg>css=[data-test="firstName"]</arg>
+<arg>${first_name}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:45.152652" elapsed="0.027244"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-11-30T13:08:45.181046" level="INFO">Fills the text 'Magar' in the given field.</msg>
+<arg>css=[data-test="lastName"]</arg>
+<arg>${last_name}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:45.180143" elapsed="0.007202"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-11-30T13:08:45.187886" level="INFO">Fills the text '00100' in the given field.</msg>
+<arg>css=[data-test="postalCode"]</arg>
+<arg>${postal_code}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:45.187511" elapsed="0.004133"/>
+</kw>
+<arg>${CUSTOMER_FIRST_NAME}</arg>
+<arg>${CUSTOMER_LAST_NAME}</arg>
+<arg>${CUSTOMER_POSTAL_CODE}</arg>
+<status status="PASS" start="2026-11-30T13:08:45.152281" elapsed="0.039439"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-11-30T13:08:45.192082" level="INFO">Clicks the element 'css=[data-test="continue"]'.</msg>
+<arg>css=[data-test="continue"]</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:45.191821" elapsed="0.028890"/>
+</kw>
+<kw name="Get Text" owner="Browser">
+<msg time="2026-11-30T13:08:45.242294" level="INFO">Text: ['Checkout: Overview']</msg>
+<arg>css=.title</arg>
+<arg>==</arg>
+<arg>Checkout: Overview</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:45.220872" elapsed="0.021517"/>
+</kw>
+<kw name="Get Element Count" owner="Browser">
+<arg>css=.cart_item</arg>
+<arg>==</arg>
+<arg>1</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns the count of elements found with ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:45.242550" elapsed="0.002113"/>
+</kw>
+<kw name="Get Text" owner="Browser">
+<msg time="2026-11-30T13:08:45.249977" level="INFO">Text: ['QTYDescription\n1\nSauce Labs Backpack\ncarry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection.\n$29.99']</msg>
+<arg>css=.cart_list</arg>
+<arg>*=</arg>
+<arg>Sauce Labs Backpack</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:45.244785" elapsed="0.005275"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-11-30T13:08:45.250509" level="INFO">Clicks the element 'css=[data-test="finish"]'.</msg>
+<arg>css=[data-test="finish"]</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:45.250204" elapsed="0.036833"/>
+</kw>
+<kw name="Get Text" owner="Browser">
+<msg time="2026-11-30T13:08:45.308293" level="INFO">Text: ['Checkout: Complete!']</msg>
+<arg>css=.title</arg>
+<arg>==</arg>
+<arg>Checkout: Complete!</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:45.287201" elapsed="0.021167"/>
+</kw>
+<kw name="Get Text" owner="Browser">
+<msg time="2026-11-30T13:08:45.312639" level="INFO">Text: ['Thank you for your order!']</msg>
+<arg>css=.complete-header</arg>
+<arg>==</arg>
+<arg>Thank you for your order!</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:45.308527" elapsed="0.004226"/>
+</kw>
+<kw name="Get Element Count" owner="Browser">
+<arg>css=.shopping_cart_badge</arg>
+<arg>==</arg>
+<arg>0</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns the count of elements found with ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:45.312881" elapsed="0.002280"/>
+</kw>
+<kw name="Close Browser" owner="Browser" type="TEARDOWN">
+<msg time="2026-11-30T13:08:45.404418" level="INFO">Closed browser</msg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-11-30T13:08:45.315363" elapsed="0.089160"/>
+</kw>
+<doc>Verify that a customer can finish an order.</doc>
+<tag>checkout</tag>
+<tag>positive</tag>
+<status status="PASS" start="2026-11-30T13:08:43.924378" elapsed="1.480197"/>
+</test>
+<status status="PASS" start="2026-11-30T13:08:42.169566" elapsed="3.237611"/>
+</suite>
+<suite id="s1-s3" name="Checkout Cancellation" source="/private/tmp/swag-robot-baseline/robot-project/tests/checkout_cancellation.robot">
+<test id="s1-s3-t1" name="Cancel From Checkout Information" line="7">
+<kw name="Open Swag Labs And Log In" owner="common_keywords" type="SETUP">
+<kw name="New Browser" owner="Browser">
+<msg time="2026-11-30T13:08:45.416264" level="INFO">{"browser": "chromium", "headless": false, "chromiumSandbox": false, "devtools": false, "handleSIGHUP": true, "handleSIGINT": true, "handleSIGTERM": true, "slowMo": 0.0, "timeout": 30000.0, "tracesDir": "/private/tmp/swag-robot-baseline-run/browser/traces/temp/3b29c5be-db22-4d54-9f97-b05f2bf938b7"}</msg>
+<msg time="2026-11-30T13:08:45.632449" level="INFO">Successfully created browser with options: {"browser":"chromium","headless":false,"chromiumSandbox":false,"devtools":false,"handleSIGHUP":true,"handleSIGINT":true,"handleSIGTERM":true,"slowMo":0,"timeout":30000,"tracesDir":"/private/tmp/swag-robot-baseline-run/browser/traces/temp/3b29c5be-db22-4d54-9f97-b05f2bf938b7"}</msg>
+<arg>chromium</arg>
+<arg>headless=False</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Create a new playwright Browser with specified options.</doc>
+<status status="PASS" start="2026-11-30T13:08:45.415905" elapsed="0.216674"/>
+</kw>
+<kw name="New Context" owner="Browser">
+<msg time="2026-11-30T13:08:45.634448" level="INFO">{
+  "acceptDownloads": true,
+  "bypassCSP": false,
+  "forcedColors": "none",
+  "ignoreHTTPSErrors": false,
+  "javaScriptEnabled": true,
+  "offline": false,
+  "reducedMotion": "no-preference",
+  "serviceWorkers": "allow",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  }
+}</msg>
+<msg time="2026-11-30T13:08:45.640848" level="INFO">Successfully created context. </msg>
+<msg time="2026-11-30T13:08:45.640905" level="INFO">{'acceptDownloads': True, 'bypassCSP': False, 'forcedColors': 'none', 'ignoreHTTPSErrors': False, 'javaScriptEnabled': True, 'offline': False, 'reducedMotion': 'no-preference', 'serviceWorkers': 'allow', 'viewport': {'width': 1280, 'height': 720}}</msg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Create a new BrowserContext with specified options.</doc>
+<status status="PASS" start="2026-11-30T13:08:45.633212" elapsed="0.007740"/>
+</kw>
+<kw name="New Page" owner="Browser">
+<msg time="2026-11-30T13:08:47.089882" level="INFO">Successfully initialized new page object and opened url: https://www.saucedemo.com/</msg>
+<arg>${BASE_URL}</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Open a new Page.</doc>
+<status status="PASS" start="2026-11-30T13:08:45.641150" elapsed="1.449425"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-11-30T13:08:47.091811" level="INFO">Fills the text 'standard_user' in the given field.</msg>
+<arg>css=[data-test="username"]</arg>
+<arg>${USERNAME}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:47.090995" elapsed="0.037739"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-11-30T13:08:47.130078" level="INFO">Fills the text 'secret_sauce' in the given field.</msg>
+<arg>css=[data-test="password"]</arg>
+<arg>${PASSWORD}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:47.129149" elapsed="0.016350"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-11-30T13:08:47.146158" level="INFO">Clicks the element 'css=[data-test="login-button"]'.</msg>
+<arg>css=[data-test="login-button"]</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:47.145714" elapsed="0.077427"/>
+</kw>
+<kw name="Get Text" owner="Browser">
+<msg time="2026-11-30T13:08:47.264626" level="INFO">Text: ['Products']</msg>
+<arg>css=.title</arg>
+<arg>==</arg>
+<arg>Products</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:47.223348" elapsed="0.041365"/>
+</kw>
+<status status="PASS" start="2026-11-30T13:08:45.415681" elapsed="1.849116"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-11-30T13:08:47.265381" level="INFO">Clicks the element 'css=[data-test="add-to-cart-sauce-labs-backpack"]'.</msg>
+<arg>css=[data-test="add-to-cart-sauce-labs-backpack"]</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:47.264920" elapsed="0.019847"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-11-30T13:08:47.285298" level="INFO">Clicks the element 'css=.shopping_cart_link'.</msg>
+<arg>css=.shopping_cart_link</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:47.284929" elapsed="0.033350"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-11-30T13:08:47.318772" level="INFO">Clicks the element 'css=[data-test="checkout"]'.</msg>
+<arg>css=[data-test="checkout"]</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:47.318439" elapsed="0.050729"/>
+</kw>
+<kw name="Get Text" owner="Browser">
+<msg time="2026-11-30T13:08:47.390984" level="INFO">Text: ['Checkout: Your Information']</msg>
+<arg>css=.title</arg>
+<arg>==</arg>
+<arg>Checkout: Your Information</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:47.369351" elapsed="0.021710"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-11-30T13:08:47.391512" level="INFO">Clicks the element 'css=[data-test="cancel"]'.</msg>
+<arg>css=[data-test="cancel"]</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:47.391201" elapsed="0.026791"/>
+</kw>
+<kw name="Get Url" owner="Browser">
+<arg>==</arg>
+<arg>${BASE_URL}cart.html</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns the current URL.</doc>
+<status status="PASS" start="2026-11-30T13:08:47.418127" elapsed="0.001364"/>
+</kw>
+<kw name="Get Text" owner="Browser">
+<msg time="2026-11-30T13:08:47.439634" level="INFO">Text: ['Your Cart']</msg>
+<arg>css=.title</arg>
+<arg>==</arg>
+<arg>Your Cart</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:47.419614" elapsed="0.020096"/>
+</kw>
+<kw name="Get Element Count" owner="Browser">
+<arg>css=.cart_item</arg>
+<arg>==</arg>
+<arg>1</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns the count of elements found with ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:47.439838" elapsed="0.001858"/>
+</kw>
+<kw name="Get Text" owner="Browser">
+<msg time="2026-11-30T13:08:47.445130" level="INFO">Text: ['QTYDescription\n1\nSauce Labs Backpack\ncarry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection.\n$29.99\nRemove']</msg>
+<arg>css=.cart_list</arg>
+<arg>*=</arg>
+<arg>Sauce Labs Backpack</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:47.441807" elapsed="0.003371"/>
+</kw>
+<kw name="Get Text" owner="Browser">
+<msg time="2026-11-30T13:08:47.455298" level="INFO">Text: ['1']</msg>
+<arg>css=.cart_quantity</arg>
+<arg>==</arg>
+<arg>1</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:47.445292" elapsed="0.010079"/>
+</kw>
+<kw name="Get Text" owner="Browser">
+<msg time="2026-11-30T13:08:47.459239" level="INFO">Text: ['$29.99']</msg>
+<arg>css=.inventory_item_price</arg>
+<arg>==</arg>
+<arg>$29.99</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:47.455511" elapsed="0.003790"/>
+</kw>
+<kw name="Close Browser" owner="Browser" type="TEARDOWN">
+<msg time="2026-11-30T13:08:47.540935" level="INFO">Closed browser</msg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-11-30T13:08:47.459466" elapsed="0.081599"/>
+</kw>
+<doc>Verify that cancelling returns to the cart and retains the product.</doc>
+<tag>cancellation</tag>
+<tag>checkout</tag>
+<tag>positive</tag>
+<status status="PASS" start="2026-11-30T13:08:45.413910" elapsed="2.127372"/>
+</test>
+<test id="s1-s3-t2" name="Cancel From Checkout Overview" line="25">
+<kw name="Open Swag Labs And Log In" owner="common_keywords" type="SETUP">
+<kw name="New Browser" owner="Browser">
+<msg time="2026-11-30T13:08:47.547712" level="INFO">{"browser": "chromium", "headless": false, "chromiumSandbox": false, "devtools": false, "handleSIGHUP": true, "handleSIGINT": true, "handleSIGTERM": true, "slowMo": 0.0, "timeout": 30000.0, "tracesDir": "/private/tmp/swag-robot-baseline-run/browser/traces/temp/58d22edd-cea6-47a1-9829-e229a8bbd480"}</msg>
+<msg time="2026-11-30T13:08:47.775891" level="INFO">Successfully created browser with options: {"browser":"chromium","headless":false,"chromiumSandbox":false,"devtools":false,"handleSIGHUP":true,"handleSIGINT":true,"handleSIGTERM":true,"slowMo":0,"timeout":30000,"tracesDir":"/private/tmp/swag-robot-baseline-run/browser/traces/temp/58d22edd-cea6-47a1-9829-e229a8bbd480"}</msg>
+<arg>chromium</arg>
+<arg>headless=False</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Create a new playwright Browser with specified options.</doc>
+<status status="PASS" start="2026-11-30T13:08:47.547182" elapsed="0.228827"/>
+</kw>
+<kw name="New Context" owner="Browser">
+<msg time="2026-11-30T13:08:47.776910" level="INFO">{
+  "acceptDownloads": true,
+  "bypassCSP": false,
+  "forcedColors": "none",
+  "ignoreHTTPSErrors": false,
+  "javaScriptEnabled": true,
+  "offline": false,
+  "reducedMotion": "no-preference",
+  "serviceWorkers": "allow",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  }
+}</msg>
+<msg time="2026-11-30T13:08:47.783090" level="INFO">Successfully created context. </msg>
+<msg time="2026-11-30T13:08:47.783143" level="INFO">{'acceptDownloads': True, 'bypassCSP': False, 'forcedColors': 'none', 'ignoreHTTPSErrors': False, 'javaScriptEnabled': True, 'offline': False, 'reducedMotion': 'no-preference', 'serviceWorkers': 'allow', 'viewport': {'width': 1280, 'height': 720}}</msg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Create a new BrowserContext with specified options.</doc>
+<status status="PASS" start="2026-11-30T13:08:47.776387" elapsed="0.006799"/>
+</kw>
+<kw name="New Page" owner="Browser">
+<msg time="2026-11-30T13:08:48.411836" level="INFO">Successfully initialized new page object and opened url: https://www.saucedemo.com/</msg>
+<arg>${BASE_URL}</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Open a new Page.</doc>
+<status status="PASS" start="2026-11-30T13:08:47.783348" elapsed="0.628680"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-11-30T13:08:48.412650" level="INFO">Fills the text 'standard_user' in the given field.</msg>
+<arg>css=[data-test="username"]</arg>
+<arg>${USERNAME}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:48.412208" elapsed="0.030256"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-11-30T13:08:48.443043" level="INFO">Fills the text 'secret_sauce' in the given field.</msg>
+<arg>css=[data-test="password"]</arg>
+<arg>${PASSWORD}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:48.442649" elapsed="0.010830"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-11-30T13:08:48.454066" level="INFO">Clicks the element 'css=[data-test="login-button"]'.</msg>
+<arg>css=[data-test="login-button"]</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:48.453673" elapsed="0.034863"/>
+</kw>
+<kw name="Get Text" owner="Browser">
+<msg time="2026-11-30T13:08:48.525202" level="INFO">Text: ['Products']</msg>
+<arg>css=.title</arg>
+<arg>==</arg>
+<arg>Products</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:48.488691" elapsed="0.036578"/>
+</kw>
+<status status="PASS" start="2026-11-30T13:08:47.546937" elapsed="0.978401"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-11-30T13:08:48.525809" level="INFO">Clicks the element 'css=[data-test="add-to-cart-sauce-labs-backpack"]'.</msg>
+<arg>css=[data-test="add-to-cart-sauce-labs-backpack"]</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:48.525443" elapsed="0.024943"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-11-30T13:08:48.550829" level="INFO">Clicks the element 'css=.shopping_cart_link'.</msg>
+<arg>css=.shopping_cart_link</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:48.550523" elapsed="0.034302"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-11-30T13:08:48.585372" level="INFO">Clicks the element 'css=[data-test="checkout"]'.</msg>
+<arg>css=[data-test="checkout"]</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:48.584998" elapsed="0.050771"/>
+</kw>
+<kw name="Enter Checkout Information" owner="common_keywords">
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-11-30T13:08:48.636523" level="INFO">Fills the text 'Suman' in the given field.</msg>
+<arg>css=[data-test="firstName"]</arg>
+<arg>${first_name}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:48.636242" elapsed="0.028670"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-11-30T13:08:48.665705" level="INFO">Fills the text 'Magar' in the given field.</msg>
+<arg>css=[data-test="lastName"]</arg>
+<arg>${last_name}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:48.665156" elapsed="0.006308"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-11-30T13:08:48.671981" level="INFO">Fills the text '00100' in the given field.</msg>
+<arg>css=[data-test="postalCode"]</arg>
+<arg>${postal_code}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:48.671622" elapsed="0.004360"/>
+</kw>
+<arg>${CUSTOMER_FIRST_NAME}</arg>
+<arg>${CUSTOMER_LAST_NAME}</arg>
+<arg>${CUSTOMER_POSTAL_CODE}</arg>
+<status status="PASS" start="2026-11-30T13:08:48.635955" elapsed="0.040104"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-11-30T13:08:48.676501" level="INFO">Clicks the element 'css=[data-test="continue"]'.</msg>
+<arg>css=[data-test="continue"]</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:48.676196" elapsed="0.027574"/>
+</kw>
+<kw name="Get Text" owner="Browser">
+<msg time="2026-11-30T13:08:48.725745" level="INFO">Text: ['Checkout: Overview']</msg>
+<arg>css=.title</arg>
+<arg>==</arg>
+<arg>Checkout: Overview</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:48.703964" elapsed="0.021858"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-11-30T13:08:48.726254" level="INFO">Clicks the element 'css=[data-test="cancel"]'.</msg>
+<arg>css=[data-test="cancel"]</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:48.725955" elapsed="0.026978"/>
+</kw>
+<kw name="Get Url" owner="Browser">
+<arg>==</arg>
+<arg>${BASE_URL}inventory.html</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns the current URL.</doc>
+<status status="PASS" start="2026-11-30T13:08:48.753090" elapsed="0.001429"/>
+</kw>
+<kw name="Get Text" owner="Browser">
+<msg time="2026-11-30T13:08:48.772676" level="INFO">Text: ['Products']</msg>
+<arg>css=.title</arg>
+<arg>==</arg>
+<arg>Products</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:48.754621" elapsed="0.018128"/>
+</kw>
+<kw name="Get Text" owner="Browser">
+<msg time="2026-11-30T13:08:48.776421" level="INFO">Text: ['1']</msg>
+<arg>css=.shopping_cart_badge</arg>
+<arg>==</arg>
+<arg>1</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:48.772878" elapsed="0.003614"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-11-30T13:08:48.776903" level="INFO">Clicks the element 'css=.shopping_cart_link'.</msg>
+<arg>css=.shopping_cart_link</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:48.776617" elapsed="0.026145"/>
+</kw>
+<kw name="Get Element Count" owner="Browser">
+<arg>css=.cart_item</arg>
+<arg>==</arg>
+<arg>1</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns the count of elements found with ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:48.802896" elapsed="0.016248"/>
+</kw>
+<kw name="Get Text" owner="Browser">
+<msg time="2026-11-30T13:08:48.823390" level="INFO">Text: ['QTYDescription\n1\nSauce Labs Backpack\ncarry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection.\n$29.99\nRemove']</msg>
+<arg>css=.cart_list</arg>
+<arg>*=</arg>
+<arg>Sauce Labs Backpack</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:48.819276" elapsed="0.004180"/>
+</kw>
+<kw name="Get Text" owner="Browser">
+<msg time="2026-11-30T13:08:48.827374" level="INFO">Text: ['1']</msg>
+<arg>css=.cart_quantity</arg>
+<arg>==</arg>
+<arg>1</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:48.823643" elapsed="0.003786"/>
+</kw>
+<kw name="Get Text" owner="Browser">
+<msg time="2026-11-30T13:08:48.831541" level="INFO">Text: ['$29.99']</msg>
+<arg>css=.inventory_item_price</arg>
+<arg>==</arg>
+<arg>$29.99</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:48.827535" elapsed="0.004059"/>
+</kw>
+<kw name="Close Browser" owner="Browser" type="TEARDOWN">
+<msg time="2026-11-30T13:08:48.918602" level="INFO">Closed browser</msg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-11-30T13:08:48.831737" elapsed="0.087039"/>
+</kw>
+<doc>Verify that cancelling returns to Products and retains the product.</doc>
+<tag>cancellation</tag>
+<tag>checkout</tag>
+<tag>positive</tag>
+<status status="PASS" start="2026-11-30T13:08:47.544576" elapsed="1.374268"/>
+</test>
+<status status="PASS" start="2026-11-30T13:08:45.410189" elapsed="3.511772"/>
+</suite>
+<suite id="s1-s4" name="Checkout Required Fields" source="/private/tmp/swag-robot-baseline/robot-project/tests/checkout_required_fields.robot">
+<test id="s1-s4-t1" name="Checkout Rejects Missing Last Name" line="7">
+<kw name="Open Swag Labs And Log In" owner="common_keywords" type="SETUP">
+<kw name="New Browser" owner="Browser">
+<msg time="2026-11-30T13:08:48.930132" level="INFO">{"browser": "chromium", "headless": false, "chromiumSandbox": false, "devtools": false, "handleSIGHUP": true, "handleSIGINT": true, "handleSIGTERM": true, "slowMo": 0.0, "timeout": 30000.0, "tracesDir": "/private/tmp/swag-robot-baseline-run/browser/traces/temp/47f6d07b-05ff-42b8-b93d-65e209c1293f"}</msg>
+<msg time="2026-11-30T13:08:49.207032" level="INFO">Successfully created browser with options: {"browser":"chromium","headless":false,"chromiumSandbox":false,"devtools":false,"handleSIGHUP":true,"handleSIGINT":true,"handleSIGTERM":true,"slowMo":0,"timeout":30000,"tracesDir":"/private/tmp/swag-robot-baseline-run/browser/traces/temp/47f6d07b-05ff-42b8-b93d-65e209c1293f"}</msg>
+<arg>chromium</arg>
+<arg>headless=False</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Create a new playwright Browser with specified options.</doc>
+<status status="PASS" start="2026-11-30T13:08:48.929155" elapsed="0.278115"/>
+</kw>
+<kw name="New Context" owner="Browser">
+<msg time="2026-11-30T13:08:49.209921" level="INFO">{
+  "acceptDownloads": true,
+  "bypassCSP": false,
+  "forcedColors": "none",
+  "ignoreHTTPSErrors": false,
+  "javaScriptEnabled": true,
+  "offline": false,
+  "reducedMotion": "no-preference",
+  "serviceWorkers": "allow",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  }
+}</msg>
+<msg time="2026-11-30T13:08:49.216184" level="INFO">Successfully created context. </msg>
+<msg time="2026-11-30T13:08:49.216227" level="INFO">{'acceptDownloads': True, 'bypassCSP': False, 'forcedColors': 'none', 'ignoreHTTPSErrors': False, 'javaScriptEnabled': True, 'offline': False, 'reducedMotion': 'no-preference', 'serviceWorkers': 'allow', 'viewport': {'width': 1280, 'height': 720}}</msg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Create a new BrowserContext with specified options.</doc>
+<status status="PASS" start="2026-11-30T13:08:49.208072" elapsed="0.008196"/>
+</kw>
+<kw name="New Page" owner="Browser">
+<msg time="2026-11-30T13:08:50.218245" level="INFO">Successfully initialized new page object and opened url: https://www.saucedemo.com/</msg>
+<arg>${BASE_URL}</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Open a new Page.</doc>
+<status status="PASS" start="2026-11-30T13:08:49.216384" elapsed="1.002159"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-11-30T13:08:50.219540" level="INFO">Fills the text 'standard_user' in the given field.</msg>
+<arg>css=[data-test="username"]</arg>
+<arg>${USERNAME}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:50.218882" elapsed="0.035044"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-11-30T13:08:50.254593" level="INFO">Fills the text 'secret_sauce' in the given field.</msg>
+<arg>css=[data-test="password"]</arg>
+<arg>${PASSWORD}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:50.254144" elapsed="0.012760"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-11-30T13:08:50.267339" level="INFO">Clicks the element 'css=[data-test="login-button"]'.</msg>
+<arg>css=[data-test="login-button"]</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:50.267042" elapsed="0.072336"/>
+</kw>
+<kw name="Get Text" owner="Browser">
+<msg time="2026-11-30T13:08:50.377325" level="INFO">Text: ['Products']</msg>
+<arg>css=.title</arg>
+<arg>==</arg>
+<arg>Products</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:50.339539" elapsed="0.037868"/>
+</kw>
+<status status="PASS" start="2026-11-30T13:08:48.928755" elapsed="1.448729"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-11-30T13:08:50.377917" level="INFO">Clicks the element 'css=[data-test="add-to-cart-sauce-labs-backpack"]'.</msg>
+<arg>css=[data-test="add-to-cart-sauce-labs-backpack"]</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:50.377601" elapsed="0.023735"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-11-30T13:08:50.401856" level="INFO">Clicks the element 'css=.shopping_cart_link'.</msg>
+<arg>css=.shopping_cart_link</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:50.401501" elapsed="0.034487"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-11-30T13:08:50.436501" level="INFO">Clicks the element 'css=[data-test="checkout"]'.</msg>
+<arg>css=[data-test="checkout"]</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:50.436141" elapsed="0.050171"/>
+</kw>
+<kw name="Enter Checkout Information" owner="common_keywords">
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-11-30T13:08:50.487149" level="INFO">Fills the text 'Suman' in the given field.</msg>
+<arg>css=[data-test="firstName"]</arg>
+<arg>${first_name}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:50.486843" elapsed="0.027717"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-11-30T13:08:50.515536" level="INFO">Fills the text '' in the given field.</msg>
+<arg>css=[data-test="lastName"]</arg>
+<arg>${last_name}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:50.514923" elapsed="0.005664"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-11-30T13:08:50.521147" level="INFO">Fills the text '00100' in the given field.</msg>
+<arg>css=[data-test="postalCode"]</arg>
+<arg>${postal_code}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:50.520759" elapsed="0.004338"/>
+</kw>
+<arg>${CUSTOMER_FIRST_NAME}</arg>
+<arg>${EMPTY}</arg>
+<arg>${CUSTOMER_POSTAL_CODE}</arg>
+<status status="PASS" start="2026-11-30T13:08:50.486513" elapsed="0.038723"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-11-30T13:08:50.525604" level="INFO">Clicks the element 'css=[data-test="continue"]'.</msg>
+<arg>css=[data-test="continue"]</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:50.525327" elapsed="0.029986"/>
+</kw>
+<kw name="Get Text" owner="Browser">
+<msg time="2026-11-30T13:08:50.560580" level="INFO">Text: ['Error: Last Name is required']</msg>
+<arg>css=[data-test="error"]</arg>
+<arg>*=</arg>
+<arg>Last Name is required</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:50.555545" elapsed="0.005113"/>
+</kw>
+<kw name="Get Url" owner="Browser">
+<arg>==</arg>
+<arg>${BASE_URL}checkout-step-one.html</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns the current URL.</doc>
+<status status="PASS" start="2026-11-30T13:08:50.560796" elapsed="0.001465"/>
+</kw>
+<kw name="Close Browser" owner="Browser" type="TEARDOWN">
+<msg time="2026-11-30T13:08:50.646244" level="INFO">Closed browser</msg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-11-30T13:08:50.562400" elapsed="0.084036"/>
+</kw>
+<doc>Verify that checkout requires a last name.</doc>
+<tag>checkout</tag>
+<tag>negative</tag>
+<status status="PASS" start="2026-11-30T13:08:48.927008" elapsed="1.719505"/>
+</test>
+<test id="s1-s4-t2" name="Checkout Rejects Missing Postal Code" line="21">
+<kw name="Open Swag Labs And Log In" owner="common_keywords" type="SETUP">
+<kw name="New Browser" owner="Browser">
+<msg time="2026-11-30T13:08:50.651880" level="INFO">{"browser": "chromium", "headless": false, "chromiumSandbox": false, "devtools": false, "handleSIGHUP": true, "handleSIGINT": true, "handleSIGTERM": true, "slowMo": 0.0, "timeout": 30000.0, "tracesDir": "/private/tmp/swag-robot-baseline-run/browser/traces/temp/2ea5dbec-f58b-4d42-8d02-66d9a9dc8d6b"}</msg>
+<msg time="2026-11-30T13:08:50.856984" level="INFO">Successfully created browser with options: {"browser":"chromium","headless":false,"chromiumSandbox":false,"devtools":false,"handleSIGHUP":true,"handleSIGINT":true,"handleSIGTERM":true,"slowMo":0,"timeout":30000,"tracesDir":"/private/tmp/swag-robot-baseline-run/browser/traces/temp/2ea5dbec-f58b-4d42-8d02-66d9a9dc8d6b"}</msg>
+<arg>chromium</arg>
+<arg>headless=False</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Create a new playwright Browser with specified options.</doc>
+<status status="PASS" start="2026-11-30T13:08:50.651478" elapsed="0.205647"/>
+</kw>
+<kw name="New Context" owner="Browser">
+<msg time="2026-11-30T13:08:50.858000" level="INFO">{
+  "acceptDownloads": true,
+  "bypassCSP": false,
+  "forcedColors": "none",
+  "ignoreHTTPSErrors": false,
+  "javaScriptEnabled": true,
+  "offline": false,
+  "reducedMotion": "no-preference",
+  "serviceWorkers": "allow",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  }
+}</msg>
+<msg time="2026-11-30T13:08:50.865400" level="INFO">Successfully created context. </msg>
+<msg time="2026-11-30T13:08:50.865456" level="INFO">{'acceptDownloads': True, 'bypassCSP': False, 'forcedColors': 'none', 'ignoreHTTPSErrors': False, 'javaScriptEnabled': True, 'offline': False, 'reducedMotion': 'no-preference', 'serviceWorkers': 'allow', 'viewport': {'width': 1280, 'height': 720}}</msg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Create a new BrowserContext with specified options.</doc>
+<status status="PASS" start="2026-11-30T13:08:50.857339" elapsed="0.008162"/>
+</kw>
+<kw name="New Page" owner="Browser">
+<msg time="2026-11-30T13:08:52.139921" level="INFO">Successfully initialized new page object and opened url: https://www.saucedemo.com/</msg>
+<arg>${BASE_URL}</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Open a new Page.</doc>
+<status status="PASS" start="2026-11-30T13:08:50.865627" elapsed="1.274622"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-11-30T13:08:52.141247" level="INFO">Fills the text 'standard_user' in the given field.</msg>
+<arg>css=[data-test="username"]</arg>
+<arg>${USERNAME}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:52.140548" elapsed="0.035007"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-11-30T13:08:52.176155" level="INFO">Fills the text 'secret_sauce' in the given field.</msg>
+<arg>css=[data-test="password"]</arg>
+<arg>${PASSWORD}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:52.175743" elapsed="0.012351"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-11-30T13:08:52.188594" level="INFO">Clicks the element 'css=[data-test="login-button"]'.</msg>
+<arg>css=[data-test="login-button"]</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:52.188232" elapsed="0.035097"/>
+</kw>
+<kw name="Get Text" owner="Browser">
+<msg time="2026-11-30T13:08:52.259525" level="INFO">Text: ['Products']</msg>
+<arg>css=.title</arg>
+<arg>==</arg>
+<arg>Products</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:52.223502" elapsed="0.036093"/>
+</kw>
+<status status="PASS" start="2026-11-30T13:08:50.651177" elapsed="1.608488"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-11-30T13:08:52.260061" level="INFO">Clicks the element 'css=[data-test="add-to-cart-sauce-labs-backpack"]'.</msg>
+<arg>css=[data-test="add-to-cart-sauce-labs-backpack"]</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:52.259769" elapsed="0.024408"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-11-30T13:08:52.284654" level="INFO">Clicks the element 'css=.shopping_cart_link'.</msg>
+<arg>css=.shopping_cart_link</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:52.284318" elapsed="0.034378"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-11-30T13:08:52.319124" level="INFO">Clicks the element 'css=[data-test="checkout"]'.</msg>
+<arg>css=[data-test="checkout"]</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:52.318833" elapsed="0.049865"/>
+</kw>
+<kw name="Enter Checkout Information" owner="common_keywords">
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-11-30T13:08:52.369539" level="INFO">Fills the text 'Suman' in the given field.</msg>
+<arg>css=[data-test="firstName"]</arg>
+<arg>${first_name}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:52.369231" elapsed="0.028929"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-11-30T13:08:52.399523" level="INFO">Fills the text 'Magar' in the given field.</msg>
+<arg>css=[data-test="lastName"]</arg>
+<arg>${last_name}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:52.398481" elapsed="0.006834"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-11-30T13:08:52.405762" level="INFO">Fills the text '' in the given field.</msg>
+<arg>css=[data-test="postalCode"]</arg>
+<arg>${postal_code}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:52.405456" elapsed="0.004954"/>
+</kw>
+<arg>${CUSTOMER_FIRST_NAME}</arg>
+<arg>${CUSTOMER_LAST_NAME}</arg>
+<arg>${EMPTY}</arg>
+<status status="PASS" start="2026-11-30T13:08:52.368906" elapsed="0.041661"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-11-30T13:08:52.411072" level="INFO">Clicks the element 'css=[data-test="continue"]'.</msg>
+<arg>css=[data-test="continue"]</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:52.410685" elapsed="0.043699"/>
+</kw>
+<kw name="Get Text" owner="Browser">
+<msg time="2026-11-30T13:08:52.458613" level="INFO">Text: ['Error: Postal Code is required']</msg>
+<arg>css=[data-test="error"]</arg>
+<arg>*=</arg>
+<arg>Postal Code is required</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:52.454538" elapsed="0.004133"/>
+</kw>
+<kw name="Get Url" owner="Browser">
+<arg>==</arg>
+<arg>${BASE_URL}checkout-step-one.html</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns the current URL.</doc>
+<status status="PASS" start="2026-11-30T13:08:52.458762" elapsed="0.001041"/>
+</kw>
+<kw name="Close Browser" owner="Browser" type="TEARDOWN">
+<msg time="2026-11-30T13:08:52.550318" level="INFO">Closed browser</msg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-11-30T13:08:52.459926" elapsed="0.090504"/>
+</kw>
+<doc>Verify that checkout requires a postal code.</doc>
+<tag>checkout</tag>
+<tag>negative</tag>
+<status status="PASS" start="2026-11-30T13:08:50.649418" elapsed="1.901063"/>
+</test>
+<status status="PASS" start="2026-11-30T13:08:48.924487" elapsed="3.629163"/>
+</suite>
+<suite id="s1-s5" name="Checkout Totals" source="/private/tmp/swag-robot-baseline/robot-project/tests/checkout_totals.robot">
+<test id="s1-s5-t1" name="Verify Two Product Checkout Totals" line="7">
+<kw name="Open Swag Labs And Log In" owner="common_keywords" type="SETUP">
+<kw name="New Browser" owner="Browser">
+<msg time="2026-11-30T13:08:52.561875" level="INFO">{"browser": "chromium", "headless": false, "chromiumSandbox": false, "devtools": false, "handleSIGHUP": true, "handleSIGINT": true, "handleSIGTERM": true, "slowMo": 0.0, "timeout": 30000.0, "tracesDir": "/private/tmp/swag-robot-baseline-run/browser/traces/temp/940075aa-e90e-4cc2-9159-bb6408332684"}</msg>
+<msg time="2026-11-30T13:08:52.766560" level="INFO">Successfully created browser with options: {"browser":"chromium","headless":false,"chromiumSandbox":false,"devtools":false,"handleSIGHUP":true,"handleSIGINT":true,"handleSIGTERM":true,"slowMo":0,"timeout":30000,"tracesDir":"/private/tmp/swag-robot-baseline-run/browser/traces/temp/940075aa-e90e-4cc2-9159-bb6408332684"}</msg>
+<arg>chromium</arg>
+<arg>headless=False</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Create a new playwright Browser with specified options.</doc>
+<status status="PASS" start="2026-11-30T13:08:52.561469" elapsed="0.205216"/>
+</kw>
+<kw name="New Context" owner="Browser">
+<msg time="2026-11-30T13:08:52.767733" level="INFO">{
+  "acceptDownloads": true,
+  "bypassCSP": false,
+  "forcedColors": "none",
+  "ignoreHTTPSErrors": false,
+  "javaScriptEnabled": true,
+  "offline": false,
+  "reducedMotion": "no-preference",
+  "serviceWorkers": "allow",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  }
+}</msg>
+<msg time="2026-11-30T13:08:52.774522" level="INFO">Successfully created context. </msg>
+<msg time="2026-11-30T13:08:52.774607" level="INFO">{'acceptDownloads': True, 'bypassCSP': False, 'forcedColors': 'none', 'ignoreHTTPSErrors': False, 'javaScriptEnabled': True, 'offline': False, 'reducedMotion': 'no-preference', 'serviceWorkers': 'allow', 'viewport': {'width': 1280, 'height': 720}}</msg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Create a new BrowserContext with specified options.</doc>
+<status status="PASS" start="2026-11-30T13:08:52.767128" elapsed="0.007551"/>
+</kw>
+<kw name="New Page" owner="Browser">
+<msg time="2026-11-30T13:08:53.227481" level="INFO">Successfully initialized new page object and opened url: https://www.saucedemo.com/</msg>
+<arg>${BASE_URL}</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Open a new Page.</doc>
+<status status="PASS" start="2026-11-30T13:08:52.774808" elapsed="0.452830"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-11-30T13:08:53.228089" level="INFO">Fills the text 'standard_user' in the given field.</msg>
+<arg>css=[data-test="username"]</arg>
+<arg>${USERNAME}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:53.227774" elapsed="0.025622"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-11-30T13:08:53.253873" level="INFO">Fills the text 'secret_sauce' in the given field.</msg>
+<arg>css=[data-test="password"]</arg>
+<arg>${PASSWORD}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:53.253549" elapsed="0.013534"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-11-30T13:08:53.267589" level="INFO">Clicks the element 'css=[data-test="login-button"]'.</msg>
+<arg>css=[data-test="login-button"]</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:53.267237" elapsed="0.072063"/>
+</kw>
+<kw name="Get Text" owner="Browser">
+<msg time="2026-11-30T13:08:53.373459" level="INFO">Text: ['Products']</msg>
+<arg>css=.title</arg>
+<arg>==</arg>
+<arg>Products</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:53.339477" elapsed="0.034056"/>
+</kw>
+<status status="PASS" start="2026-11-30T13:08:52.561266" elapsed="0.812334"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-11-30T13:08:53.374018" level="INFO">Clicks the element 'css=[data-test="add-to-cart-sauce-labs-backpack"]'.</msg>
+<arg>css=[data-test="add-to-cart-sauce-labs-backpack"]</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:53.373705" elapsed="0.027539"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-11-30T13:08:53.401715" level="INFO">Clicks the element 'css=[data-test="add-to-cart-sauce-labs-bike-light"]'.</msg>
+<arg>css=[data-test="add-to-cart-sauce-labs-bike-light"]</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:53.401390" elapsed="0.032798"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-11-30T13:08:53.434703" level="INFO">Clicks the element 'css=.shopping_cart_link'.</msg>
+<arg>css=.shopping_cart_link</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:53.434356" elapsed="0.035181"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-11-30T13:08:53.470090" level="INFO">Clicks the element 'css=[data-test="checkout"]'.</msg>
+<arg>css=[data-test="checkout"]</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:53.469718" elapsed="0.049747"/>
+</kw>
+<kw name="Enter Checkout Information" owner="common_keywords">
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-11-30T13:08:53.520403" level="INFO">Fills the text 'Suman' in the given field.</msg>
+<arg>css=[data-test="firstName"]</arg>
+<arg>${first_name}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:53.520064" elapsed="0.028655"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-11-30T13:08:53.549632" level="INFO">Fills the text 'Magar' in the given field.</msg>
+<arg>css=[data-test="lastName"]</arg>
+<arg>${last_name}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:53.549039" elapsed="0.006592"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-11-30T13:08:53.556189" level="INFO">Fills the text '00100' in the given field.</msg>
+<arg>css=[data-test="postalCode"]</arg>
+<arg>${postal_code}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:53.555809" elapsed="0.005032"/>
+</kw>
+<arg>${CUSTOMER_FIRST_NAME}</arg>
+<arg>${CUSTOMER_LAST_NAME}</arg>
+<arg>${CUSTOMER_POSTAL_CODE}</arg>
+<status status="PASS" start="2026-11-30T13:08:53.519699" elapsed="0.041235"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-11-30T13:08:53.561399" level="INFO">Clicks the element 'css=[data-test="continue"]'.</msg>
+<arg>css=[data-test="continue"]</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:53.561047" elapsed="0.043827"/>
+</kw>
+<kw name="Get Text" owner="Browser">
+<msg time="2026-11-30T13:08:53.627851" level="INFO">Text: ['Checkout: Overview']</msg>
+<arg>css=.title</arg>
+<arg>==</arg>
+<arg>Checkout: Overview</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:53.605099" elapsed="0.022869"/>
+</kw>
+<kw name="Get Element Count" owner="Browser">
+<arg>css=.cart_item</arg>
+<arg>==</arg>
+<arg>2</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns the count of elements found with ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:53.628157" elapsed="0.003481"/>
+</kw>
+<kw name="Get Text" owner="Browser">
+<msg time="2026-11-30T13:08:53.637461" level="INFO">Text: ['$29.99']</msg>
+<arg>css=.cart_item:has-text("Sauce Labs Backpack") .inventory_item_price</arg>
+<arg>==</arg>
+<arg>$29.99</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:53.631811" elapsed="0.005736"/>
+</kw>
+<kw name="Get Text" owner="Browser">
+<msg time="2026-11-30T13:08:53.641630" level="INFO">Text: ['$9.99']</msg>
+<arg>css=.cart_item:has-text("Sauce Labs Bike Light") .inventory_item_price</arg>
+<arg>==</arg>
+<arg>$9.99</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:53.637701" elapsed="0.004008"/>
+</kw>
+<kw name="Get Text" owner="Browser">
+<msg time="2026-11-30T13:08:53.645835" level="INFO">Text: ['Item total: $39.98']</msg>
+<arg>css=.summary_subtotal_label</arg>
+<arg>==</arg>
+<arg>Item total: $39.98</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:53.641848" elapsed="0.004039"/>
+</kw>
+<kw name="Get Text" owner="Browser">
+<msg time="2026-11-30T13:08:53.649488" level="INFO">Text: ['Tax: $3.20']</msg>
+<arg>css=.summary_tax_label</arg>
+<arg>==</arg>
+<arg>Tax: $3.20</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:53.646005" elapsed="0.003563"/>
+</kw>
+<kw name="Get Text" owner="Browser">
+<msg time="2026-11-30T13:08:53.653083" level="INFO">Text: ['Total: $43.18']</msg>
+<arg>css=.summary_total_label</arg>
+<arg>==</arg>
+<arg>Total: $43.18</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="PASS" start="2026-11-30T13:08:53.649698" elapsed="0.003433"/>
+</kw>
+<kw name="Close Browser" owner="Browser" type="TEARDOWN">
+<msg time="2026-11-30T13:08:53.733809" level="INFO">Closed browser</msg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-11-30T13:08:53.653301" elapsed="0.080616"/>
+</kw>
+<doc>Verify product prices and the expected checkout amounts.</doc>
+<tag>checkout</tag>
+<tag>positive</tag>
+<tag>totals</tag>
+<status status="PASS" start="2026-11-30T13:08:52.559547" elapsed="1.174425"/>
+</test>
+<status status="PASS" start="2026-11-30T13:08:52.556907" elapsed="1.180237"/>
+</suite>
+<status status="PASS" start="2026-11-30T13:08:33.223824" elapsed="20.516481"/>
+</suite>
+<statistics>
+<total>
+<stat pass="10" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="2" fail="0" skip="0">cancellation</stat>
+<stat pass="3" fail="0" skip="0">cart</stat>
+<stat pass="7" fail="0" skip="0">checkout</stat>
+<stat pass="3" fail="0" skip="0">negative</stat>
+<stat pass="7" fail="0" skip="0">positive</stat>
+<stat pass="1" fail="0" skip="0">totals</stat>
+</tag>
+<suite>
+<stat name="Tests" id="s1" pass="10" fail="0" skip="0">Tests</stat>
+<stat name="Cart" id="s1-s1" pass="3" fail="0" skip="0">Tests.Cart</stat>
+<stat name="Checkout" id="s1-s2" pass="2" fail="0" skip="0">Tests.Checkout</stat>
+<stat name="Checkout Cancellation" id="s1-s3" pass="2" fail="0" skip="0">Tests.Checkout Cancellation</stat>
+<stat name="Checkout Required Fields" id="s1-s4" pass="2" fail="0" skip="0">Tests.Checkout Required Fields</stat>
+<stat name="Checkout Totals" id="s1-s5" pass="1" fail="0" skip="0">Tests.Checkout Totals</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

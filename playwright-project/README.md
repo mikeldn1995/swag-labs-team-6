@@ -1,10 +1,10 @@
 # Swag Labs Playwright tests
 
-**Team 6: Michal Kowalczyk and Suman**
+**Team 6: Michal Kowalczyk and Suman Balampaki Magar**
 
 **Playwright scope owner: Michal Kowalczyk**
 
-This project implements **TC-LP01–TC-LP09** from the approved Swag Labs test plan. It tests login, product information, sorting, menu navigation and logout against `https://www.saucedemo.com/`.
+This project implements **TC-LP01–TC-LP09** from the approved Swag Labs test plan. It tests login, product information, sorting, menu navigation and logout against `https://www.saucedemo.com/`. It also includes **CMP-01**, a complete shopping journey used for the comparison with Robot Framework in the [joint project report](../PROJECT-REPORT.md).
 
 ## Install and run
 
@@ -28,6 +28,7 @@ npm run test:headed
 npm run test:ui
 npm run report
 npm test -- --grep TC-LP07
+npm test -- --grep CMP-01
 ```
 
 `npm run report` opens the latest HTML report. No real account, API token or environment file is needed. The usernames and password in `test-data/swag-labs.ts` are public demo credentials shown on the Swag Labs login page. Do not put personal credentials in this public repository.
@@ -44,7 +45,7 @@ The tests compare product prices to the plan's independent constants. Sorting is
 
 ## Coverage
 
-There are **nine logical plan cases and 12 independently isolated executions**. TC-LP02 has two credential variations and TC-LP03 has three missing-field variations. TC-LP07 checks all four sort modes as named steps within one execution.
+There are **13 independently isolated executions**: 12 covering the nine planned cases, plus the shared CMP-01 journey. TC-LP02 has two credential variations and TC-LP03 has three missing-field variations. TC-LP07 checks all four sort modes as named steps within one execution.
 
 | Plan ID | Automated checks | Executions |
 | --- | --- | ---: |
@@ -57,14 +58,18 @@ There are **nine logical plan cases and 12 independently isolated executions**. 
 | TC-LP07 | A–Z, Z–A, low–high and high–low sorting; full order and unchanged product/price membership | 1 |
 | TC-LP08 | All Items from Backpack details; menu close without navigation; exactly one Backpack retained in cart | 1 |
 | TC-LP09 | Logout and direct navigation to inventory in the same context require login again | 1 |
+| CMP-01 | Same two-product purchase as Robot: empty cart, items/quantities/prices, customer details, amounts, confirmation, Back Home and empty cart | 1 |
+
+CMP-01 uses Backpack and Bike Light with synthetic customer details **Test / Tester / 02600**. It calculates the expected subtotal ($39.98) and total ($43.18) from independent test data. Tax ($3.20) is the plan's observed demo baseline, not a published tax rule. A mismatch needs investigation before it is called an application defect.
 
 ## Files
 
 ```text
-pages/                Reusable login and shop interactions/assertions
-test-data/            Public demo accounts, products, errors and sort options
+pages/                Reusable login, shop and checkout interactions/assertions
+test-data/            Public demo accounts, products, customer details and expected values
 tests/login.spec.ts   TC-LP01–TC-LP04 and TC-LP09
 tests/products.spec.ts TC-LP05–TC-LP08
+tests/shared-checkout.spec.ts CMP-01 comparison journey
 tests/fixtures.ts     Page objects and recorded environment for each execution
 playwright.config.ts  Browser, viewport, timeouts, isolation and reporting
 evidence/             Archived execution record and screenshots
@@ -72,13 +77,15 @@ evidence/             Archived execution record and screenshots
 
 ## Results and defect handling
 
-See [the recorded run](evidence/2026-11-30/REPORT.md) for actual results, environment, timings and evidence. New runs produce:
+The [reviewed run](evidence/2026-11-30-reviewed/REPORT.md) passed **13/13 executions**, with no failures, skips or flaky tests. It records the environment, timings and evidence. The [original 12-execution run](evidence/2026-11-30/REPORT.md) is retained as an earlier record. New runs produce:
 
 - `playwright-report/`: interactive HTML report with checks, named steps and attachments.
 - `results/results.json`: machine-readable Playwright results.
 - `test-results/`: one final screenshot per execution, plus traces for failures.
 
-These generated working folders are ignored by Git. The dated `evidence/` folder preserves the submitted run separately, so a local rerun does not overwrite that record. Screenshots show the final state; the execution record and source assertions provide evidence of intermediate checks.
+These generated working folders are ignored by Git. The dated `evidence/` folders preserve recorded runs separately, so a local rerun does not overwrite them. Screenshots show the final state; CMP-01 also captures the overview and confirmation. The execution record and source assertions provide evidence of intermediate checks.
+
+To view the archived interactive report, run `npx playwright show-report evidence/2026-11-30-reviewed/html-report` from this project folder.
 
 A failed test needs investigation before calling it an application defect. If the website or browser cannot be reached, record the case as **Blocked** in the evaluation and keep the original error. An assertion mismatch with a reproducible application problem is **Failed**. A fix to test code is recorded separately from an application bug.
 
@@ -86,9 +93,9 @@ For an application bug, record: defect ID, linked case, environment, preconditio
 
 ## Limits and review
 
-This suite covers the standard and locked demo accounts in desktop Chromium. It does not establish results for Suman's nine cart/checkout cases, other browsers, mobile devices, performance, security, accessibility compliance or real payments. Passing these tests is not approval of the whole purchase flow.
+This suite covers selected login/product cases and one purchase journey using the standard and locked demo accounts in desktop Chromium. The separate Robot suite checks the nine planned cart/checkout cases. Neither suite establishes results for other browsers, mobile devices, performance, security, accessibility compliance or real payments.
 
-Suman's cross-review and the joint framework comparison are **pending**; see the [team checklist](../README.md#before-final-submission).
+The shared journey and [framework comparison](../PROJECT-REPORT.md#comparison-of-the-tools) are complete. Suman's cross-review and final joint approval remain **pending**; see the [team checklist](../README.md#before-final-submission).
 
 ## Sources
 

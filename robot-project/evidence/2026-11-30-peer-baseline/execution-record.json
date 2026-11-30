@@ -1,0 +1,136 @@
+{
+  "generator": "Robot 7.5.1 (Python 3.12.14 on darwin)",
+  "runStatus": {
+    "status": "PASS",
+    "start": "2026-11-30T13:08:33.223824",
+    "elapsed": "20.516481"
+  },
+  "counts": {
+    "pass": "10",
+    "fail": "0",
+    "skip": "0"
+  },
+  "environment": {
+    "os": "macOS 27.0.1 / Darwin 27.0.0 arm64",
+    "python": "3.12.14",
+    "robotframework": "7.5.1",
+    "browserLibrary": "21.0.0",
+    "browserBatteries": "21.0.0",
+    "bundledPlaywright": "1.64.1",
+    "chromium": "156.0.8078.4",
+    "viewport": {
+      "width": 1280,
+      "height": 720
+    },
+    "headless": false,
+    "userAgent": "",
+    "timeZone": "Europe/London (UTC+00:00 on 30 November 2026)",
+    "baseURL": "https://www.saucedemo.com/"
+  },
+  "executions": [
+    {
+      "name": "Add Two Products To Cart",
+      "tags": [
+        "cart",
+        "positive"
+      ],
+      "status": "passed",
+      "startTime": "2026-11-30T13:08:33.318864",
+      "durationSeconds": 6.150654
+    },
+    {
+      "name": "Remove Products From Cart",
+      "tags": [
+        "cart",
+        "positive"
+      ],
+      "status": "passed",
+      "startTime": "2026-11-30T13:08:39.473832",
+      "durationSeconds": 1.200686
+    },
+    {
+      "name": "Cart Retains Products After Continue Shopping",
+      "tags": [
+        "cart",
+        "positive"
+      ],
+      "status": "passed",
+      "startTime": "2026-11-30T13:08:40.677721",
+      "durationSeconds": 1.485979
+    },
+    {
+      "name": "Checkout Rejects Missing First Name",
+      "tags": [
+        "checkout",
+        "negative"
+      ],
+      "status": "passed",
+      "startTime": "2026-11-30T13:08:42.172952",
+      "durationSeconds": 1.74819
+    },
+    {
+      "name": "Complete Checkout With Valid Information",
+      "tags": [
+        "checkout",
+        "positive"
+      ],
+      "status": "passed",
+      "startTime": "2026-11-30T13:08:43.924378",
+      "durationSeconds": 1.480197
+    },
+    {
+      "name": "Cancel From Checkout Information",
+      "tags": [
+        "cancellation",
+        "checkout",
+        "positive"
+      ],
+      "status": "passed",
+      "startTime": "2026-11-30T13:08:45.413910",
+      "durationSeconds": 2.127372
+    },
+    {
+      "name": "Cancel From Checkout Overview",
+      "tags": [
+        "cancellation",
+        "checkout",
+        "positive"
+      ],
+      "status": "passed",
+      "startTime": "2026-11-30T13:08:47.544576",
+      "durationSeconds": 1.374268
+    },
+    {
+      "name": "Checkout Rejects Missing Last Name",
+      "tags": [
+        "checkout",
+        "negative"
+      ],
+      "status": "passed",
+      "startTime": "2026-11-30T13:08:48.927008",
+      "durationSeconds": 1.719505
+    },
+    {
+      "name": "Checkout Rejects Missing Postal Code",
+      "tags": [
+        "checkout",
+        "negative"
+      ],
+      "status": "passed",
+      "startTime": "2026-11-30T13:08:50.649418",
+      "durationSeconds": 1.901063
+    },
+    {
+      "name": "Verify Two Product Checkout Totals",
+      "tags": [
+        "checkout",
+        "positive",
+        "totals"
+      ],
+      "status": "passed",
+      "startTime": "2026-11-30T13:08:52.559547",
+      "durationSeconds": 1.174425
+    }
+  ],
+  "screenshots": []
+}

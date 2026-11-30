@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+# Keep original results and dated evidence; use this folder for local reruns.
+local-results/
+results/latest/

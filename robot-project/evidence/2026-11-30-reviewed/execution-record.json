@@ -1,0 +1,206 @@
+{
+  "generator": "Robot 7.5.1 (Python 3.12.14 on darwin)",
+  "runStatus": {
+    "status": "PASS",
+    "start": "2026-11-30T13:13:46.922426",
+    "elapsed": "17.210415"
+  },
+  "counts": {
+    "pass": "13",
+    "fail": "0",
+    "skip": "0"
+  },
+  "environment": {
+    "os": "macOS 27.0.1 / Darwin 27.0.0 arm64",
+    "python": "3.12.14",
+    "robotframework": "7.5.1",
+    "browserLibrary": "21.0.0",
+    "browserBatteries": "21.0.0",
+    "bundledPlaywright": "1.64.1",
+    "chromium": "156.0.8078.4",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "headless": true,
+    "userAgent": "Browser user agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.8078.4 Safari/537.36",
+    "timeZone": "Europe/London (UTC+00:00 on 30 November 2026)",
+    "baseURL": "https://www.saucedemo.com/"
+  },
+  "executions": [
+    {
+      "name": "TC-01 - Add Two Products To Cart",
+      "tags": [
+        "cart",
+        "high",
+        "positive",
+        "TC-01"
+      ],
+      "status": "passed",
+      "startTime": "2026-11-30T13:13:47.047913",
+      "durationSeconds": 3.213086
+    },
+    {
+      "name": "TC-02 - Remove Bike Light And Check Re-add Availability",
+      "tags": [
+        "cart",
+        "high",
+        "positive",
+        "TC-02"
+      ],
+      "status": "passed",
+      "startTime": "2026-11-30T13:13:50.264645",
+      "durationSeconds": 0.947914
+    },
+    {
+      "name": "TC-03 - Retain Backpack After Continue Shopping",
+      "tags": [
+        "cart",
+        "medium",
+        "positive",
+        "TC-03"
+      ],
+      "status": "passed",
+      "startTime": "2026-11-30T13:13:51.215359",
+      "durationSeconds": 1.375447
+    },
+    {
+      "name": "TC-05 - Continue With Valid Checkout Information",
+      "tags": [
+        "checkout",
+        "high",
+        "positive",
+        "TC-05"
+      ],
+      "status": "passed",
+      "startTime": "2026-11-30T13:13:52.600623",
+      "durationSeconds": 1.284401
+    },
+    {
+      "name": "TC-07 - Complete Two Product Order And Empty Cart",
+      "tags": [
+        "checkout",
+        "high",
+        "positive",
+        "TC-07"
+      ],
+      "status": "passed",
+      "startTime": "2026-11-30T13:13:53.887345",
+      "durationSeconds": 1.669157
+    },
+    {
+      "name": "TC-08 - Cancel From Checkout Information",
+      "tags": [
+        "cancellation",
+        "checkout",
+        "medium",
+        "positive",
+        "TC-08"
+      ],
+      "status": "passed",
+      "startTime": "2026-11-30T13:13:55.564339",
+      "durationSeconds": 1.264879
+    },
+    {
+      "name": "TC-09 - Cancel From Checkout Overview",
+      "tags": [
+        "cancellation",
+        "checkout",
+        "medium",
+        "positive",
+        "TC-09"
+      ],
+      "status": "passed",
+      "startTime": "2026-11-30T13:13:56.831856",
+      "durationSeconds": 1.013313
+    },
+    {
+      "name": "TC-04A - Reject All Checkout Fields Empty",
+      "tags": [
+        "checkout",
+        "high",
+        "negative",
+        "TC-04"
+      ],
+      "status": "passed",
+      "startTime": "2026-11-30T13:13:57.853127",
+      "durationSeconds": 0.75231
+    },
+    {
+      "name": "TC-04B - Reject Missing First Name",
+      "tags": [
+        "checkout",
+        "high",
+        "negative",
+        "TC-04"
+      ],
+      "status": "passed",
+      "startTime": "2026-11-30T13:13:58.607653",
+      "durationSeconds": 1.018097
+    },
+    {
+      "name": "TC-04C - Reject Missing Last Name",
+      "tags": [
+        "checkout",
+        "high",
+        "negative",
+        "TC-04"
+      ],
+      "status": "passed",
+      "startTime": "2026-11-30T13:13:59.628728",
+      "durationSeconds": 1.086248
+    },
+    {
+      "name": "TC-04D - Reject Missing Postal Code",
+      "tags": [
+        "checkout",
+        "high",
+        "negative",
+        "TC-04"
+      ],
+      "status": "passed",
+      "startTime": "2026-11-30T13:14:00.718226",
+      "durationSeconds": 0.909643
+    },
+    {
+      "name": "TC-06 - Verify Two Product Checkout Amounts",
+      "tags": [
+        "checkout",
+        "high",
+        "positive",
+        "TC-06",
+        "totals"
+      ],
+      "status": "passed",
+      "startTime": "2026-11-30T13:14:01.634756",
+      "durationSeconds": 1.230136
+    },
+    {
+      "name": "CMP-01 - Shared Two Product Purchase Journey",
+      "tags": [
+        "checkout",
+        "CMP-01",
+        "comparison",
+        "positive"
+      ],
+      "status": "passed",
+      "startTime": "2026-11-30T13:14:02.871633",
+      "durationSeconds": 1.25629
+    }
+  ],
+  "screenshots": [
+    "browser/screenshot/TC-02 - Remove Bike Light And Check Re-add Availability-1.png",
+    "browser/screenshot/CMP-01 - Shared Two Product Purchase Journey-1.png",
+    "browser/screenshot/TC-05 - Continue With Valid Checkout Information-1.png",
+    "browser/screenshot/TC-04D - Reject Missing Postal Code-1.png",
+    "browser/screenshot/TC-09 - Cancel From Checkout Overview-1.png",
+    "browser/screenshot/TC-01 - Add Two Products To Cart-1.png",
+    "browser/screenshot/TC-04C - Reject Missing Last Name-1.png",
+    "browser/screenshot/TC-04B - Reject Missing First Name-1.png",
+    "browser/screenshot/TC-04A - Reject All Checkout Fields Empty-1.png",
+    "browser/screenshot/TC-08 - Cancel From Checkout Information-1.png",
+    "browser/screenshot/TC-06 - Verify Two Product Checkout Amounts-1.png",
+    "browser/screenshot/TC-03 - Retain Backpack After Continue Shopping-1.png",
+    "browser/screenshot/TC-07 - Complete Two Product Order And Empty Cart-1.png"
+  ]
+}

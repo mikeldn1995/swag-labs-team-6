@@ -1,0 +1,11 @@
+{
+  "requirements.txt": "9fd11879d4e5986846d4583b07ac6db287318101d8006dec56b80f043c781749",
+  "resources/common_keywords.robot": "b4ea06591191f0f26973f3e24c2e3ee73f7a78f8c662f39c5762373df50a370b",
+  "tests/cart.robot": "b6231f27ad8252fade6b84efc1529159f02a5280db9ff3e60bf8c4ff17325b88",
+  "tests/checkout.robot": "dc6b9eb0df587ac5e10a0141675ac2c89ef22b4841fb577b4864b79039b1e82e",
+  "tests/checkout_cancellation.robot": "f4b3404b30ea98c40d7e1e20efbaef9f594cc755cac401e9cefd348feec96be1",
+  "tests/checkout_required_fields.robot": "2779def16e3902978ea92ac1d1e40f35a80b547e3bdb2d27491d3fe27f5ea02c",
+  "tests/checkout_totals.robot": "f7a8dc2fa343d7c6dc3cb36768aba0d2fef9f49c55141e8887be0aa6a1b8d275",
+  "tests/comparison.robot": "b68a63ca0c8606ef405fa5d516b9f8a457c68393ccddd530e2b4ca5b68756da9",
+  "variables/test_data.robot": "1bb3ca2922652754c6a726393f5ebc470f27c2afd9d495ea38ec81c6a30cfd6c"
+}

@@ -1,33 +1,34 @@
 *** Settings ***
 Resource         ../resources/common_keywords.robot
 Test Setup       Open Swag Labs And Log In
-Test Teardown    Close Browser
+Test Teardown    Capture Evidence And Close Browser
+Test Timeout     45 seconds
 
 *** Test Cases ***
-Checkout Rejects Missing Last Name
-    [Documentation]    Verify that checkout requires a last name.
-    [Tags]    checkout    negative
+TC-04A - Reject All Checkout Fields Empty
+    [Tags]    TC-04    negative    checkout    high
+    Prepare Backpack Checkout
+    Enter Checkout Information    ${EMPTY}    ${EMPTY}    ${EMPTY}
+    Click    css=[data-test="continue"]
+    Required Field Error Should Be Shown    Error: First Name is required
 
-    Click    css=[data-test="add-to-cart-sauce-labs-backpack"]
-    Click    css=.shopping_cart_link
-    Click    css=[data-test="checkout"]
+TC-04B - Reject Missing First Name
+    [Tags]    TC-04    negative    checkout    high
+    Prepare Backpack Checkout
+    Enter Checkout Information    ${EMPTY}    ${CUSTOMER_LAST_NAME}    ${CUSTOMER_POSTAL_CODE}
+    Click    css=[data-test="continue"]
+    Required Field Error Should Be Shown    Error: First Name is required
 
+TC-04C - Reject Missing Last Name
+    [Tags]    TC-04    negative    checkout    high
+    Prepare Backpack Checkout
     Enter Checkout Information    ${CUSTOMER_FIRST_NAME}    ${EMPTY}    ${CUSTOMER_POSTAL_CODE}
     Click    css=[data-test="continue"]
+    Required Field Error Should Be Shown    Error: Last Name is required
 
-    Get Text    css=[data-test="error"]    *=    Last Name is required
-    Get Url    ==    ${BASE_URL}checkout-step-one.html
-
-Checkout Rejects Missing Postal Code
-    [Documentation]    Verify that checkout requires a postal code.
-    [Tags]    checkout    negative
-
-    Click    css=[data-test="add-to-cart-sauce-labs-backpack"]
-    Click    css=.shopping_cart_link
-    Click    css=[data-test="checkout"]
-
+TC-04D - Reject Missing Postal Code
+    [Tags]    TC-04    negative    checkout    high
+    Prepare Backpack Checkout
     Enter Checkout Information    ${CUSTOMER_FIRST_NAME}    ${CUSTOMER_LAST_NAME}    ${EMPTY}
     Click    css=[data-test="continue"]
-
-    Get Text    css=[data-test="error"]    *=    Postal Code is required
-    Get Url    ==    ${BASE_URL}checkout-step-one.html
+    Required Field Error Should Be Shown    Error: Postal Code is required

@@ -21,6 +21,11 @@ export const errors = {
   locked: 'Epic sadface: Sorry, this user has been locked out.',
 };
 
+export const checkoutCustomer = { firstName: 'Test', lastName: 'Tester', postalCode: '02600' };
+
+// Recorded test-plan observation for this two-product demo basket, not a tax specification.
+export const checkoutBaseline = { taxCents: 320 };
+
 export type Product = { id: number; name: string; price: string; description: string };
 
 // Prices come from the approved plan; descriptions were checked on the public demo.

@@ -1,48 +1,29 @@
 *** Settings ***
 Resource         ../resources/common_keywords.robot
 Test Setup       Open Swag Labs And Log In
-Test Teardown    Close Browser
+Test Teardown    Capture Evidence And Close Browser
+Test Timeout     45 seconds
 
 *** Test Cases ***
-Cancel From Checkout Information
-    [Documentation]    Verify that cancelling returns to the cart and retains the product.
-    [Tags]    checkout    cancellation    positive
-
-    Click    css=[data-test="add-to-cart-sauce-labs-backpack"]
-    Click    css=.shopping_cart_link
-    Click    css=[data-test="checkout"]
-
-    Get Text    css=.title    ==    Checkout: Your Information
+TC-08 - Cancel From Checkout Information
+    [Documentation]    Return to the cart with Backpack retained and no order confirmation.
+    [Tags]    TC-08    checkout    cancellation    positive    medium
+    Prepare Backpack Checkout
     Click    css=[data-test="cancel"]
+    Get Text    css=[data-test="title"]    ==    Your Cart
+    Cart Should Contain Only Backpack
+    Order Confirmation Should Be Absent
 
-    Get Url    ==    ${BASE_URL}cart.html
-    Get Text    css=.title    ==    Your Cart
-    Get Element Count    css=.cart_item    ==    1
-    Get Text    css=.cart_list    *=    Sauce Labs Backpack
-    Get Text    css=.cart_quantity    ==    1
-    Get Text    css=.inventory_item_price    ==    $29.99
-
-Cancel From Checkout Overview
-    [Documentation]    Verify that cancelling returns to Products and retains the product.
-    [Tags]    checkout    cancellation    positive
-
-    Click    css=[data-test="add-to-cart-sauce-labs-backpack"]
-    Click    css=.shopping_cart_link
-    Click    css=[data-test="checkout"]
-
-    Enter Checkout Information    ${CUSTOMER_FIRST_NAME}    ${CUSTOMER_LAST_NAME}    ${CUSTOMER_POSTAL_CODE}
-    Click    css=[data-test="continue"]
-
-    Get Text    css=.title    ==    Checkout: Overview
+TC-09 - Cancel From Checkout Overview
+    [Documentation]    Return to Products, then verify retained Backpack and no order confirmation.
+    [Tags]    TC-09    checkout    cancellation    positive    medium
+    Prepare Backpack Checkout
+    Continue With Valid Information
+    Product Row Should Match    ${BACKPACK_NAME}    ${BACKPACK_PRICE}
     Click    css=[data-test="cancel"]
-
-    Get Url    ==    ${BASE_URL}inventory.html
-    Get Text    css=.title    ==    Products
-    Get Text    css=.shopping_cart_badge    ==    1
-
-    Click    css=.shopping_cart_link
-
-    Get Element Count    css=.cart_item    ==    1
-    Get Text    css=.cart_list    *=    Sauce Labs Backpack
-    Get Text    css=.cart_quantity    ==    1
-    Get Text    css=.inventory_item_price    ==    $29.99
+    Products Page Should Be Open
+    Get Text    css=[data-test="shopping-cart-badge"]    ==    1
+    Order Confirmation Should Be Absent
+    Open Cart
+    Cart Should Contain Only Backpack
+    Order Confirmation Should Be Absent
