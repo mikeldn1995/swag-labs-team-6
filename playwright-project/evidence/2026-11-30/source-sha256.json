@@ -1,0 +1,12 @@
+{
+  "package-lock.json": "17f2a1ad10e3a0af8b30d6bcd31764134ca227135041048e3c57d7701dfb6ce6",
+  "package.json": "7c8a4cbe398c276f31c97418a271a771eb34e3ab440d43046b31a625604e597c",
+  "pages/LoginPage.ts": "b71a879e7c275d1f66deb05afb2cc168c0d52628e3a3a6abd0db22ef7497cfb4",
+  "pages/ShopPage.ts": "d4958456a43b01dcfc487f1ea530176b3e93f8ab39b0cad191279e72bbd51563",
+  "playwright.config.ts": "bc4cea54c1fce8a8bb73c80847f5c6e9d590b3116268d9796810ed8ed060d950",
+  "test-data/swag-labs.ts": "11146f4e1b5fc8b9f0ff549bea5deeec552b202c5f0305db8992ed1981d8fac2",
+  "tests/fixtures.ts": "46bf1cdc07ccf8b264f332ff281e952f74e46940a5a34b3f4ff04a636d40dc63",
+  "tests/login.spec.ts": "dea0a5d3ffcfac825fe6df6c9c5787e40297553f48f91b778378947c7a506d3d",
+  "tests/products.spec.ts": "d80d9a4e2e400c80e71a2db36838e5e154a7c83ff8e7f3887b8028d9dafe72df",
+  "tsconfig.json": "479616f6e3b698742e41248262572d9f232fa492928f4dad115073dc6aebd0e2"
+}

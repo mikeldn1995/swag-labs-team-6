@@ -1,0 +1,329 @@
+{
+  "stats": {
+    "startTime": "2026-11-30T11:45:02.260Z",
+    "duration": 14622.667,
+    "expected": 12,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "executions": [
+    {
+      "caseId": "TC-LP01",
+      "title": "TC-LP01 | valid standard login opens Products",
+      "status": "passed",
+      "durationMs": 405,
+      "startTime": "2026-11-30T11:45:02.599Z",
+      "environment": {
+        "recordedAt": "2026-11-30T11:45:02.685Z",
+        "os": "Darwin 27.0.0 arm64",
+        "node": "v22.2.0",
+        "browser": "chromium",
+        "browserVersion": "159.0.8154.6",
+        "playwright": "1.65.1",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "baseURL": "https://www.saucedemo.com"
+      },
+      "screenshot": "screenshots/01-TC-LP01.png",
+      "steps": []
+    },
+    {
+      "caseId": "TC-LP02",
+      "title": "TC-LP02 | rejects wrong password",
+      "status": "passed",
+      "durationMs": 1220,
+      "startTime": "2026-11-30T11:45:03.094Z",
+      "environment": {
+        "recordedAt": "2026-11-30T11:45:03.097Z",
+        "os": "Darwin 27.0.0 arm64",
+        "node": "v22.2.0",
+        "browser": "chromium",
+        "browserVersion": "159.0.8154.6",
+        "playwright": "1.65.1",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "baseURL": "https://www.saucedemo.com"
+      },
+      "screenshot": "screenshots/02-TC-LP02.png",
+      "steps": []
+    },
+    {
+      "caseId": "TC-LP02",
+      "title": "TC-LP02 | rejects unknown username",
+      "status": "passed",
+      "durationMs": 684,
+      "startTime": "2026-11-30T11:45:04.319Z",
+      "environment": {
+        "recordedAt": "2026-11-30T11:45:04.322Z",
+        "os": "Darwin 27.0.0 arm64",
+        "node": "v22.2.0",
+        "browser": "chromium",
+        "browserVersion": "159.0.8154.6",
+        "playwright": "1.65.1",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "baseURL": "https://www.saucedemo.com"
+      },
+      "screenshot": "screenshots/03-TC-LP02.png",
+      "steps": []
+    },
+    {
+      "caseId": "TC-LP03",
+      "title": "TC-LP03 | validates both fields empty",
+      "status": "passed",
+      "durationMs": 909,
+      "startTime": "2026-11-30T11:45:05.008Z",
+      "environment": {
+        "recordedAt": "2026-11-30T11:45:05.011Z",
+        "os": "Darwin 27.0.0 arm64",
+        "node": "v22.2.0",
+        "browser": "chromium",
+        "browserVersion": "159.0.8154.6",
+        "playwright": "1.65.1",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "baseURL": "https://www.saucedemo.com"
+      },
+      "screenshot": "screenshots/04-TC-LP03.png",
+      "steps": []
+    },
+    {
+      "caseId": "TC-LP03",
+      "title": "TC-LP03 | validates username empty",
+      "status": "passed",
+      "durationMs": 864,
+      "startTime": "2026-11-30T11:45:05.923Z",
+      "environment": {
+        "recordedAt": "2026-11-30T11:45:05.926Z",
+        "os": "Darwin 27.0.0 arm64",
+        "node": "v22.2.0",
+        "browser": "chromium",
+        "browserVersion": "159.0.8154.6",
+        "playwright": "1.65.1",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "baseURL": "https://www.saucedemo.com"
+      },
+      "screenshot": "screenshots/05-TC-LP03.png",
+      "steps": []
+    },
+    {
+      "caseId": "TC-LP03",
+      "title": "TC-LP03 | validates password empty",
+      "status": "passed",
+      "durationMs": 404,
+      "startTime": "2026-11-30T11:45:06.792Z",
+      "environment": {
+        "recordedAt": "2026-11-30T11:45:06.795Z",
+        "os": "Darwin 27.0.0 arm64",
+        "node": "v22.2.0",
+        "browser": "chromium",
+        "browserVersion": "159.0.8154.6",
+        "playwright": "1.65.1",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "baseURL": "https://www.saucedemo.com"
+      },
+      "screenshot": "screenshots/06-TC-LP03.png",
+      "steps": []
+    },
+    {
+      "caseId": "TC-LP04",
+      "title": "TC-LP04 | locked account cannot log in",
+      "status": "passed",
+      "durationMs": 813,
+      "startTime": "2026-11-30T11:45:07.201Z",
+      "environment": {
+        "recordedAt": "2026-11-30T11:45:07.204Z",
+        "os": "Darwin 27.0.0 arm64",
+        "node": "v22.2.0",
+        "browser": "chromium",
+        "browserVersion": "159.0.8154.6",
+        "playwright": "1.65.1",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "baseURL": "https://www.saucedemo.com"
+      },
+      "screenshot": "screenshots/07-TC-LP04.png",
+      "steps": []
+    },
+    {
+      "caseId": "TC-LP09",
+      "title": "TC-LP09 | logout prevents direct inventory access",
+      "status": "passed",
+      "durationMs": 2391,
+      "startTime": "2026-11-30T11:45:08.019Z",
+      "environment": {
+        "recordedAt": "2026-11-30T11:45:08.021Z",
+        "os": "Darwin 27.0.0 arm64",
+        "node": "v22.2.0",
+        "browser": "chromium",
+        "browserVersion": "159.0.8154.6",
+        "playwright": "1.65.1",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "baseURL": "https://www.saucedemo.com"
+      },
+      "screenshot": "screenshots/08-TC-LP09.png",
+      "steps": [
+        {
+          "title": "Log out from the menu",
+          "duration": 961
+        },
+        {
+          "title": "Revisit the protected URL in the same browser context",
+          "duration": 523
+        }
+      ]
+    },
+    {
+      "caseId": "TC-LP05",
+      "title": "TC-LP05 | inventory information matches both product detail pages",
+      "status": "passed",
+      "durationMs": 1145,
+      "startTime": "2026-11-30T11:45:10.417Z",
+      "environment": {
+        "recordedAt": "2026-11-30T11:45:10.420Z",
+        "os": "Darwin 27.0.0 arm64",
+        "node": "v22.2.0",
+        "browser": "chromium",
+        "browserVersion": "159.0.8154.6",
+        "playwright": "1.65.1",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "baseURL": "https://www.saucedemo.com"
+      },
+      "screenshot": "screenshots/09-TC-LP05.png",
+      "steps": [
+        {
+          "title": "Check Sauce Labs Backpack card and name link",
+          "duration": 325
+        },
+        {
+          "title": "Check Sauce Labs Bike Light card and name link",
+          "duration": 133
+        }
+      ]
+    },
+    {
+      "caseId": "TC-LP06",
+      "title": "TC-LP06 | add and remove Backpack on its detail page",
+      "status": "passed",
+      "durationMs": 1052,
+      "startTime": "2026-11-30T11:45:11.568Z",
+      "environment": {
+        "recordedAt": "2026-11-30T11:45:11.570Z",
+        "os": "Darwin 27.0.0 arm64",
+        "node": "v22.2.0",
+        "browser": "chromium",
+        "browserVersion": "159.0.8154.6",
+        "playwright": "1.65.1",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "baseURL": "https://www.saucedemo.com"
+      },
+      "screenshot": "screenshots/10-TC-LP06.png",
+      "steps": [
+        {
+          "title": "Add from details and verify one cart item",
+          "duration": 98
+        },
+        {
+          "title": "Remove on details and verify the empty cart",
+          "duration": 230
+        }
+      ]
+    },
+    {
+      "caseId": "TC-LP07",
+      "title": "TC-LP07 | all four sort options preserve the complete inventory",
+      "status": "passed",
+      "durationMs": 466,
+      "startTime": "2026-11-30T11:45:12.625Z",
+      "environment": {
+        "recordedAt": "2026-11-30T11:45:12.628Z",
+        "os": "Darwin 27.0.0 arm64",
+        "node": "v22.2.0",
+        "browser": "chromium",
+        "browserVersion": "159.0.8154.6",
+        "playwright": "1.65.1",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "baseURL": "https://www.saucedemo.com"
+      },
+      "screenshot": "screenshots/11-TC-LP07.png",
+      "steps": [
+        {
+          "title": "Name (A to Z)",
+          "duration": 14
+        },
+        {
+          "title": "Name (Z to A)",
+          "duration": 13
+        },
+        {
+          "title": "Price (low to high)",
+          "duration": 13
+        },
+        {
+          "title": "Price (high to low)",
+          "duration": 14
+        }
+      ]
+    },
+    {
+      "caseId": "TC-LP08",
+      "title": "TC-LP08 | All Items and closing the menu retain cart state",
+      "status": "passed",
+      "durationMs": 3736,
+      "startTime": "2026-11-30T11:45:13.096Z",
+      "environment": {
+        "recordedAt": "2026-11-30T11:45:13.099Z",
+        "os": "Darwin 27.0.0 arm64",
+        "node": "v22.2.0",
+        "browser": "chromium",
+        "browserVersion": "159.0.8154.6",
+        "playwright": "1.65.1",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "baseURL": "https://www.saucedemo.com"
+      },
+      "screenshot": "screenshots/12-TC-LP08.png",
+      "steps": [
+        {
+          "title": "All Items returns from details to inventory",
+          "duration": 965
+        },
+        {
+          "title": "Close the menu without navigating",
+          "duration": 1760
+        }
+      ]
+    }
+  ]
+}
