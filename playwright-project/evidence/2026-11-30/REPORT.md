@@ -15,6 +15,8 @@
 - Commands: `npm run typecheck`, then `PLAYWRIGHT_BROWSERS_PATH=0 npm test`.
 - The browser was installed inside `node_modules` using `PLAYWRIGHT_BROWSERS_PATH=0 npx playwright install chromium`. For a normal installation, follow the README's default browser-cache commands instead.
 
+Suman's cross-review and the joint framework comparison are **pending**; see the [team checklist](../README.md#before-final-submission).
+
 ## Actual results
 
 TC-LP02 has two data variations and TC-LP03 has three. The four TC-LP07 sort selections are named steps within one test.
