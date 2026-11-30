@@ -6,7 +6,7 @@ Fundamentals of Functional Testing — 30 November 2026
 
 ## Result
 
-All **18 planned cases passed** in the final runs. Playwright passed **13 executions** and Robot Framework passed **13 executions**, giving **26 passed executions in total**. Neither final suite had failed or skipped tests; Playwright also reported no flaky tests.
+The final automated runs passed the implemented checks for all **18 planned cases**. Playwright passed **13 executions** and Robot Framework passed **13 executions**, giving **26 passed executions in total**. Neither final suite had failed or skipped tests; Playwright also reported no flaky tests. These are execution results; acceptance remains pending, including agreement on the provisional tax expectation used in TC-06 and CMP-01.
 
 Each suite contains 12 executions for its nine planned cases because some cases have several input variations. Each also includes **CMP-01**, the same additional shopping journey implemented in both tools. CMP-01 is a comparison case, not a nineteenth case from the original plan.
 
@@ -37,7 +37,7 @@ These results cover the public [Swag Labs demo](https://www.saucedemo.com/) in d
 | TC-03 | Backpack quantity, price and badge remain correct after Continue Shopping | Passed |
 | TC-04 | All fields empty, missing first name, missing last name and missing postal code | Passed — 4 variations |
 | TC-05 | Valid information opens overview with both correct product rows and no error | Passed |
-| TC-06 | Product prices, calculated subtotal, recorded tax baseline and calculated total | Passed |
+| TC-06 | Product prices, calculated subtotal, recorded tax baseline and calculated total | Assertions passed; tax baseline agreement pending |
 | TC-07 | Two-product order confirmation, Back Home and an explicitly empty cart | Passed |
 | TC-08 | Cancel from information returns to the cart with Backpack retained | Passed |
 | TC-09 | Cancel from overview returns to Products with Backpack retained | Passed |
@@ -64,6 +64,12 @@ Both approaches use Playwright browser technology. This comparison concerns how 
 
 The shared journey makes the functional scope comparable, but the installed browser versions differ. The final runs also overlapped, and there was only one recorded final run of each suite. Their durations are recorded as evidence, **not used as a speed benchmark**.
 
+## Manual walkthrough and exploration
+
+A later interactive walkthrough checked error recovery, cart persistence after refresh and the normal purchase journey. It also found two potential validation issues: an empty basket can be completed as an order, and customer fields containing only spaces can reach checkout overview. The [exploratory review](EXPLORATORY-REVIEW.md) records the actual steps, environment, evidence, proposed expectations, severity and priority.
+
+These observations need requirements review because the plan does not explicitly define those inputs. They are not additional failed executions of the planned cases. The session took place after automation, rather than before it as proposed in the plan; that difference is recorded for joint review.
+
 ## Review changes and contributions
 
 Suman created the original Robot tests, reusable keywords, variables, installation instructions and execution reports. Michal created the Playwright login/product suite and its evidence.
@@ -72,7 +78,7 @@ Before changes, the original Robot suite was rerun and **all 10 executions passe
 
 The review updates added the all-empty checkout variation, explicit planned case IDs, product price/quantity checks, the planned removal data, re-add availability, and proof that the cart is empty after ordering. Cancellation checks, visibility assertions, the agreed viewport and consistent synthetic customer data were also completed. These changes strengthened checks without relaxing expected outcomes.
 
-Michal's contribution includes the Robot review updates, the shared CMP-01 implementation in both tools, the final reruns and this combined report. **Suman's review of the updated work and Playwright suite is still pending.** This report does not claim that both members have approved the final version.
+Michal's contribution includes the Robot review updates, the shared CMP-01 implementation in both tools, the final reruns, the later exploratory review and this combined report. **Suman's review of the updated work and Playwright suite is still pending.** This report does not claim that both members have approved the final version.
 
 ## Environment, evidence and limits
 
@@ -89,9 +95,9 @@ Evidence:
 - [Final Playwright run — 13 passed](playwright-project/evidence/2026-11-30-reviewed/REPORT.md) and [execution record](playwright-project/evidence/2026-11-30-reviewed/execution-record.json), with screenshots linked from the report.
 - [Final Robot run — 13 passed](robot-project/evidence/2026-11-30-reviewed/REPORT.md), [HTML report](robot-project/evidence/2026-11-30-reviewed/report.html), [keyword log](robot-project/evidence/2026-11-30-reviewed/log.html), [XML](robot-project/evidence/2026-11-30-reviewed/output.xml) and [source hashes](robot-project/evidence/2026-11-30-reviewed/source-sha256.json).
 
-No application defects were observed in the final runs. The missing assertions found during review were test coverage gaps. No planned case remains failed, blocked, skipped or unexecuted in these runs.
+No application defects were observed within the final automated runs. The later exploration raised OBS-01 and OBS-02 for requirements review. The missing assertions found during code review were test coverage gaps. All automated executions completed and passed their implemented assertions; final acceptance remains pending rather than inferred from the green results.
 
-Coverage is limited to the selected demo accounts, planned functions and recorded desktop Chromium environments. It excludes other browsers, mobile devices, performance, security testing, a full accessibility assessment and real payments. The live demo can change after the run. Final joint review and Canvas submissions are not recorded as complete.
+Automated coverage is limited to the selected demo accounts, planned functions and recorded desktop Chromium environments. It excludes other browsers, mobile devices, performance, security testing, a full accessibility assessment and real payments. The later exploratory session used the separate environment described in its record. The live demo can change after the run. Final joint review and Canvas submissions are not recorded as complete.
 
 ## Sources
 

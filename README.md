@@ -13,12 +13,13 @@ See the [Playwright README](playwright-project/README.md) and [Robot Framework R
 
 ## Current results
 
-The final runs on **30 November 2026** passed all **18 planned cases**. Each suite passed **13 executions**: 12 executions covering its nine planned cases, plus the shared CMP-01 shopping journey. This gives **26 passed executions**, with no failures or skips.
+The final automated runs on **30 November 2026** passed the implemented checks for all **18 planned cases**. Each suite passed **13 executions**: 12 executions covering its nine planned cases, plus the shared CMP-01 shopping journey. This gives **26 passed executions**, with no failures or skips. Final acceptance is pending, including agreement on the provisional tax expectation.
 
 - [Combined project report](PROJECT-REPORT.md): case mapping, results, review changes, contributions, framework comparison and limitations.
 - [Final Playwright evidence](playwright-project/evidence/2026-11-30-reviewed/REPORT.md).
 - [Final Robot Framework evidence](robot-project/evidence/2026-11-30-reviewed/REPORT.md).
 - [Original Robot suite rerun](robot-project/evidence/2026-11-30-peer-baseline/REPORT.md): 10 passed before the review updates.
+- [Later manual walkthrough and exploratory review](EXPLORATORY-REVIEW.md): normal-flow checks and two potential validation issues awaiting requirements review.
 
 Suman created the original Robot suite. Michal created the Playwright suite, completed the Robot review updates, implemented CMP-01 in both tools and recorded the combined results. Suman's review of the updated work remains pending.
 
@@ -29,6 +30,7 @@ Suman created the original Robot suite. Michal created the Playwright suite, com
 - [x] Implement and run the same representative shopping journey in both tools.
 - [x] Compare setup, readability, assertions, reports and maintenance.
 - [x] Combine execution results for all 18 planned cases and record limitations.
+- [x] Perform and record a later manual walkthrough and exploratory checks, including the timing difference from the plan.
 - [ ] Suman reviews and runs the Playwright suite and reviews the updated Robot tests and comparison.
-- [ ] Both members complete the final review, including the provisional checkout tax assumption and recorded changes.
+- [ ] Both members complete the final review, including the provisional checkout tax assumption, exploratory observations, walkthrough timing and recorded changes.
 - [ ] Submit the Playwright repository URL or file in Canvas and upload the Robot project file separately.
