@@ -22,5 +22,5 @@ The latest recorded runs passed **13 Playwright tests** and **13 Robot Framework
 
 ## Documentation
 
-- [Project report](PROJECT-REPORT.md): coverage, results, framework comparison and limitations.
+- [Project report](PROJECT-REPORT.md): coverage, results, framework comparison, limitations and submission records.
 - [Exploratory review](EXPLORATORY-REVIEW.md): manual checks and observations.

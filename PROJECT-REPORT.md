@@ -2,11 +2,13 @@
 
 **Michal Kowalczyk and Suman Balampaki Magar**
 
-Fundamentals of Functional Testing — 30 November 2026
+Fundamentals of Functional Testing
+
+Test runs: **30 November 2026** · Documentation updated: **1 December 2026**
 
 ## Result
 
-The final automated runs passed the implemented checks for all **18 planned cases**. Playwright passed **13 executions** and Robot Framework passed **13 executions**, giving **26 passed executions in total**. Neither final suite had failed or skipped tests; Playwright also reported no flaky tests. These are execution results; acceptance remains pending, including agreement on the provisional tax expectation used in TC-06 and CMP-01.
+The final automated runs passed the implemented checks for all **18 planned cases**. Playwright passed **13 executions** and Robot Framework passed **13 executions**, giving **26 passed executions in total**. Neither final suite had failed or skipped tests; Playwright also reported no flaky tests. Both projects have been submitted in Canvas.
 
 Each suite contains 12 executions for its nine planned cases because some cases have several input variations. Each also includes **CMP-01**, the same additional shopping journey implemented in both tools. CMP-01 is a comparison case, not a nineteenth case from the original plan.
 
@@ -16,7 +18,7 @@ These results cover the public [Swag Labs demo](https://www.saucedemo.com/) in d
 
 ### Michal's Playwright cases
 
-| Case | Checks covered | Final status |
+| Case | Checks covered | Execution result |
 | --- | --- | --- |
 | TC-LP01 | Valid standard login opens Products without a login error | Passed |
 | TC-LP02 | Wrong password and unknown username are rejected | Passed — 2 variations |
@@ -30,14 +32,14 @@ These results cover the public [Swag Labs demo](https://www.saucedemo.com/) in d
 
 ### Suman's Robot Framework cases
 
-| Case | Checks covered | Final status |
+| Case | Checks covered | Execution result |
 | --- | --- | --- |
 | TC-01 | Both products appear once with quantity 1, correct prices and badge 2 | Passed |
 | TC-02 | Remove Bike Light, retain Backpack, and check Bike Light can be added again | Passed |
 | TC-03 | Backpack quantity, price and badge remain correct after Continue Shopping | Passed |
 | TC-04 | All fields empty, missing first name, missing last name and missing postal code | Passed — 4 variations |
 | TC-05 | Valid information opens overview with both correct product rows and no error | Passed |
-| TC-06 | Product prices, calculated subtotal, recorded tax baseline and calculated total | Assertions passed; tax baseline agreement pending |
+| TC-06 | Product prices, calculated subtotal, recorded tax baseline and calculated total | Passed against the recorded demo baseline |
 | TC-07 | Two-product order confirmation, Back Home and an explicitly empty cart | Passed |
 | TC-08 | Cancel from information returns to the cart with Backpack retained | Passed |
 | TC-09 | Cancel from overview returns to Products with Backpack retained | Passed |
@@ -48,7 +50,7 @@ Both CMP-01 tests use `standard_user`, a fresh browser context and an initially 
 
 The tests check the overview, **$39.98 subtotal**, **$3.20 tax** and **$43.18 total**, finish the order, check the confirmation, select Back Home and open the cart to prove it is empty. Both implementations passed this journey.
 
-Expected subtotal and total are calculated from test data rather than copied from the application's displayed totals. The $3.20 tax remains the recorded demo baseline from the plan. Matching it confirms this basket's observed behaviour, not a general tax rule. Joint review of that assumption is still pending.
+Expected subtotal and total are calculated from test data rather than copied from the application's displayed totals. The $3.20 tax is the provisional demo baseline recorded in the plan and observed again during the walkthrough. Matching it confirms this basket's observed behaviour, not a general tax rule. A different value would need investigation before being reported as a defect.
 
 ## Comparison of the tools
 
@@ -68,7 +70,7 @@ The shared journey makes the functional scope comparable, but the installed brow
 
 A later interactive walkthrough checked error recovery, cart persistence after refresh and the normal purchase journey. It also found two potential validation issues: an empty basket can be completed as an order, and customer fields containing only spaces can reach checkout overview. The [exploratory review](EXPLORATORY-REVIEW.md) records the actual steps, environment, evidence, proposed expectations, severity and priority.
 
-These observations need requirements review because the plan does not explicitly define those inputs. They are not additional failed executions of the planned cases. The session took place after automation, rather than before it as proposed in the plan; that difference is recorded for joint review.
+The plan does not explicitly define those inputs, so the observations remain open for requirements review. They are not additional failed executions of the planned cases. The walkthrough took place after automation, rather than before it as proposed in the plan; this is a recorded difference from the planned sequence.
 
 ## Review changes and contributions
 
@@ -78,7 +80,9 @@ Before changes, the original Robot suite was rerun and **all 10 executions passe
 
 The review updates added the all-empty checkout variation, explicit planned case IDs, product price/quantity checks, the planned removal data, re-add availability, and proof that the cart is empty after ordering. Cancellation checks, visibility assertions, the agreed viewport and consistent synthetic customer data were also completed. These changes strengthened checks without relaxing expected outcomes.
 
-Michal's contribution includes the Robot review updates, the shared CMP-01 implementation in both tools, the final reruns, the later exploratory review and this combined report. **Suman's review of the updated work and Playwright suite is still pending.** This report does not claim that both members have approved the final version.
+Michal's contribution includes the Robot review updates, the shared CMP-01 implementation in both tools, the final reruns, the later exploratory review and this combined report.
+
+The repository records Michal's review and rerun of Robot. As of 1 December, a separate Playwright peer-review confirmation from Suman and joint acceptance of the pricing assumption and exploratory observations are not recorded. The submission record below does not replace that confirmation.
 
 ## Environment, evidence and limits
 
@@ -95,17 +99,24 @@ Evidence:
 - [Final Playwright run — 13 passed](playwright-project/evidence/2026-11-30-reviewed/REPORT.md) and [execution record](playwright-project/evidence/2026-11-30-reviewed/execution-record.json), with screenshots linked from the report.
 - [Final Robot run — 13 passed](robot-project/evidence/2026-11-30-reviewed/REPORT.md), [HTML report](robot-project/evidence/2026-11-30-reviewed/report.html), [keyword log](robot-project/evidence/2026-11-30-reviewed/log.html), [XML](robot-project/evidence/2026-11-30-reviewed/output.xml) and [source hashes](robot-project/evidence/2026-11-30-reviewed/source-sha256.json).
 
-No application defects were observed within the final automated runs. The later exploration raised OBS-01 and OBS-02 for requirements review. The missing assertions found during code review were test coverage gaps. All automated executions completed and passed their implemented assertions; final acceptance remains pending rather than inferred from the green results.
+No application defects were observed within the final automated runs. The later exploration raised OBS-01 and OBS-02 for requirements review. The missing assertions found during code review were test coverage gaps. All automated executions completed and passed their implemented assertions.
 
-Automated coverage is limited to the selected demo accounts, planned functions and recorded desktop Chromium environments. It excludes other browsers, mobile devices, performance, security testing, a full accessibility assessment and real payments. The later exploratory session used the separate environment described in its record. The live demo can change after the run. Final joint review remains pending.
+Automated coverage is limited to the selected demo accounts, planned functions and recorded desktop Chromium environments. It excludes other browsers, mobile devices, performance, security testing, a full accessibility assessment and real payments. The later exploratory session used the separate environment described in its record. The live demo can change after the run.
 
-## Submission status
+## Submissions
 
-Michal submitted the [Playwright project URL](https://github.com/mikeldn1995/swag-labs-team-6/tree/main/playwright-project) to its Canvas assignment on 30 November 2026 at 13:43 (Canvas display). Canvas confirmed a successful submission and attempt 1. It counts for the whole group. The Robot assignment is separate and still showed zero attempts when checked afterwards; Suman will submit it when ready. Submission does not record Suman's review or final joint approval.
+Both group assignments were submitted on **30 November 2026** and checked in Canvas on **1 December 2026**.
+
+| Assignment | Submitted material | Canvas record |
+| --- | --- | --- |
+| [Playwright](https://canvas.laurea.fi/courses/14637/assignments/292719) | [Playwright project on GitHub](https://github.com/mikeldn1995/swag-labs-team-6/tree/main/playwright-project) | Submitted, attempt 1 |
+| [Robot Framework](https://canvas.laurea.fi/courses/14637/assignments/292718) | `swag-labs-team-6-main.zip`, with the Robot project link in Suman's submission comment | Submitted, attempt 1 |
+
+The Robot upload was checked against GitHub commit `8894b34`: all **108 files matched**, including the updated source, reports and execution evidence. This documentation update does not change the tested code or the archived results. Each assignment submission counts for the whole group.
 
 ## Sources
 
-Accessed 30 November 2026:
+Test sources accessed 30 November 2026; Canvas submission records checked 1 December 2026:
 
 - Team 6, **Swag Labs Test Plan**, version 1.0, 8 November 2026: scenarios, TC-LP01–TC-LP09, TC-01–TC-09, data, environment and comparison scope.
 - [Swag Labs](https://www.saucedemo.com/): application under test and published demo accounts.

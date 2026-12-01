@@ -28,4 +28,4 @@ CMP-01 checks the same two-product journey as Robot: empty cart; Backpack and Bi
 
 Evidence: [execution record](execution-record.json), [Playwright JSON](playwright-results.json), [source hashes](source-sha256.json), and [interactive report](html-report/index.html). From the project folder, use `npx playwright show-report evidence/2026-11-30-reviewed/html-report` to view the archived interactive report. Paths in the JSON are made portable; statuses and timings are unchanged.
 
-No application defect was observed in this run. This is a functional check of the selected desktop Chromium scenarios, not proof that the entire application has no defects. See the [joint project report](../../../PROJECT-REPORT.md) for review changes, complete coverage, the framework comparison and remaining peer-review status.
+No application defect was observed in this run. This is a functional check of the selected desktop Chromium scenarios, not proof that the entire application has no defects. See the [joint project report](../../../PROJECT-REPORT.md) for review changes, complete coverage, the framework comparison and submission records.

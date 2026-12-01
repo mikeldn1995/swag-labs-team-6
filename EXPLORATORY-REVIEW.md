@@ -7,7 +7,7 @@
 
 The approved plan includes a short walkthrough and exploration of unclear messages and unexpected behaviour. This session checked login error recovery, cart persistence and checkout validation through the visible [Swag Labs](https://www.saucedemo.com/) interface.
 
-This was a **later walkthrough, after the automated runs**. It does not establish that the planned pre-automation walkthrough took place. That timing difference is recorded for final review.
+This was a **later walkthrough, after the automated runs**. It does not establish that the planned pre-automation walkthrough took place. This records a difference from the planned sequence.
 
 - Environment: macOS 27.0.1, desktop in-app browser, measured page viewport **1280 × 720**. The exact browser engine/version was not exposed by the browser controls, so it is not claimed here.
 - Account: the published `standard_user` demo account and password shown on the login page.
@@ -24,7 +24,7 @@ This was a **later walkthrough, after the automated runs**. It does not establis
 | Cart persistence | After Back Home, added Backpack and Bike Light. Cart showed each once at quantity 1, prices $29.99/$9.99 and badge 2. Reloading the cart page retained these values. | No lost or duplicated product was observed. Refresh extends the scripted navigation checks. |
 | Whitespace-only details | With both products in the cart, entered three spaces into First Name, Last Name and Zip/Postal Code. Reading the rendered inputs confirmed length 3 in each. Continue opened Overview without a validation error. Cancel returned to Products and retained both products in the cart. | Unexpected validation behaviour; recorded as OBS-02 below. The whitespace order was not finished. |
 | Checkout error recovery | Reopened checkout, submitted empty fields and saw `Error: First Name is required`. Entered Test / Tester / 02600 without dismissing the error and selected Continue. Overview opened without an error. | The missing-field message was understandable and correction allowed progress. |
-| Valid purchase and cleanup | Overview showed both products at quantity 1, subtotal $39.98, tax $3.20 and total $43.18. Finish showed `Thank you for your order!`. Back Home returned to Products; opening the cart showed no product rows and a cart control labelled `Cart, empty`. Logged out and verified the login page. | The normal purchase journey worked. The amounts match the recorded baseline, but observation alone does not resolve the pending agreement on the tax expectation. |
+| Valid purchase and cleanup | Overview showed both products at quantity 1, subtotal $39.98, tax $3.20 and total $43.18. Finish showed `Thank you for your order!`. Back Home returned to Products; opening the cart showed no product rows and a cart control labelled `Cart, empty`. Logged out and verified the login page. | The normal purchase journey worked and the amounts matched the recorded demo baseline. This observation does not establish a general tax rule. |
 
 ## OBS-01 — An empty basket can be completed as an order
 
@@ -62,8 +62,8 @@ Reproduction:
 
 **Expected rule to confirm:** trim whitespace and reject a required field if nothing remains. The plan defines missing values but does not explicitly define whitespace handling. If this is deliberately simplified demo behaviour, record the limitation instead of changing the existing tests to manufacture a failure.
 
-## Follow-up
+## Outcome and limitations
 
-Suman and Michal should review both observations, the later timing of this walkthrough and the provisional tax expectation before final acceptance. No application fix or retest is claimed. If a fix becomes available, repeat the affected exploration and the related cart/checkout regression cases.
+Both observations remain open because the expected behaviour for those inputs is not defined in the plan. No application fix or retest is claimed. If a fix becomes available, the affected exploration and related cart/checkout regression cases should be repeated. The [project report](PROJECT-REPORT.md#review-changes-and-contributions) records the review status and the pricing assumption.
 
 The automated runs still contain **26 passed executions**. These observations do not change their actual results or prove that the rest of the application is defect-free. See the [project report](PROJECT-REPORT.md) for the complete scope and evidence.

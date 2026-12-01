@@ -51,13 +51,10 @@ The first development run passed 9 executions and failed 3 product executions (T
 
 Those initial failures were test synchronization defects, not confirmed Swag Labs application bugs. **No application defect report was opened from the final run.**
 
-The selected login and product features met their planned assertions in this environment. Results do not cover other accounts, browsers, mobile devices, performance, security, accessibility compliance or real payments. Cart checks here support product/menu scenarios; they do not replace Suman's nine checkout/cart cases. Acceptance of the whole purchase process remains pending the Robot results and joint review.
+The selected login and product features met their planned assertions in this environment. Results do not cover other accounts, browsers, mobile devices, performance, security, accessibility compliance or real payments. Cart checks here support product/menu scenarios; they do not replace Suman's nine checkout/cart cases. At the time of this original run, combined evaluation of the purchase process still awaited the Robot results and joint review.
 
-## Remaining work at the time of this run
+## Later project record
 
-- Suman runs and reviews this Playwright suite; Michal runs and reviews the Robot suite.
-- Record any agreed changes to data or expectations and combine statuses for all 18 cases.
-- Run the shared representative shopping journey in both frameworks and write the promised comparison.
-- Complete the two Canvas submissions. GitHub publication alone is not submission.
+The subsequent reviewed runs, combined results, framework comparison and submissions are documented in the [project report](../../../PROJECT-REPORT.md). This file preserves the earlier 12-execution result and does not replace that later record.
 
 The assignment briefs do not request a separate Word report. This execution report supplies the results/evaluation evidence, alongside the README and source code. Sources are listed in the [project README](../../README.md#sources).
